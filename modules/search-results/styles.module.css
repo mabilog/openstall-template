@@ -1,0 +1,122 @@
+@layer modules {
+  .results {
+    --columns: 4;
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .inner {
+    display: grid;
+    gap: var(--space-5);
+    grid-template-columns: minmax(0, 1fr);
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .inner h1 {
+    font-size: calc(40px * var(--text-scale, 1));
+    line-height: 1.15;
+  }
+
+  .inner p {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .form {
+    display: flex;
+    gap: var(--space-2);
+    max-width: 560px;
+  }
+
+  /* It keeps its place, so nothing moves when it appears. */
+  .form:not([data-ready]) {
+    visibility: hidden;
+  }
+
+  .form input {
+    background: transparent;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-button);
+    color: inherit;
+    flex: 1;
+    font: inherit;
+    /* Smaller text makes an iPhone zoom in. */
+    font-size: 16px;
+    min-width: 0;
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .form button {
+    background: var(--color-accent);
+    border: var(--border-width) solid var(--color-accent);
+    border-radius: var(--radius-button);
+    color: var(--color-on-accent);
+    cursor: pointer;
+    font: inherit;
+    padding: var(--space-3) var(--space-5);
+  }
+
+  .retry {
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    justify-self: start;
+    min-height: 32px;
+    padding: 0;
+    text-decoration: underline;
+  }
+
+  .others {
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .others h2 {
+    font-size: calc(22px * var(--text-scale, 1));
+  }
+
+  .others ul {
+    display: grid;
+    gap: var(--space-2);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .others a {
+    color: inherit;
+  }
+
+  .others mark {
+    background: none;
+    color: inherit;
+    font-weight: 700;
+  }
+
+  .instead {
+    display: grid;
+    gap: var(--space-6) var(--space-5);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .results :is(input, button, .others a):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 767.98px) {
+    .inner h1 {
+      font-size: calc(28px * var(--text-scale, 1));
+    }
+
+    .instead {
+      gap: var(--space-5) var(--space-4);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}

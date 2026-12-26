@@ -1,0 +1,49 @@
+@layer modules {
+  .slide {
+    display: grid;
+    flex: 0 0 100%;
+    min-width: 0;
+    padding: var(--space-8) var(--gutter);
+    place-items: center var(--block-align, start);
+    scroll-snap-align: start;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    margin-inline: auto;
+    max-width: var(--page-width);
+    overflow-wrap: anywhere;
+    width: 100%;
+  }
+
+  .content > * {
+    margin: 0;
+    max-width: 620px;
+  }
+
+  .content > :is(h2, p) {
+    align-self: var(--block-align, flex-start);
+  }
+
+  .content h2 {
+    font-size: calc(48px * var(--text-scale, 1));
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  .content p {
+    font-size: calc(18px * var(--text-scale, 1));
+  }
+
+  @media (max-width: 767.98px) {
+    .slide {
+      padding-block: var(--space-7);
+    }
+
+    .content h2 {
+      font-size: calc(34px * var(--text-scale, 1));
+    }
+  }
+}

@@ -1,0 +1,35 @@
+@layer modules {
+  .spacer {
+    height: var(--space-6);
+  }
+
+  .spacer[data-height="small"] {
+    height: var(--space-4);
+  }
+
+  .spacer[data-height="large"] {
+    height: var(--space-7);
+  }
+
+  .spacer[data-height="huge"] {
+    height: var(--space-8);
+  }
+
+  @media (max-width: 767.98px) {
+    .spacer[data-height-mobile="small"] {
+      height: var(--space-4);
+    }
+
+    .spacer[data-height-mobile="medium"] {
+      height: var(--space-6);
+    }
+
+    .spacer[data-height-mobile="large"] {
+      height: var(--space-7);
+    }
+
+    .spacer[data-height-mobile="huge"] {
+      height: var(--space-8);
+    }
+  }
+}

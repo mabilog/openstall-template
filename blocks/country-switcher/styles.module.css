@@ -1,0 +1,21 @@
+@layer modules {
+  .select {
+    background: var(--color-background);
+    border: 1px solid currentColor;
+    border-radius: var(--radius-button);
+    color: inherit;
+    font: inherit;
+    max-width: 100%;
+    padding: var(--space-1) var(--space-2);
+  }
+
+  /* It keeps its place, so nothing moves when it appears. */
+  .select:not([data-ready]) {
+    visibility: hidden;
+  }
+
+  .select:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}

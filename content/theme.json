@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "cards": {
+    "badge": true,
+    "secondPhoto": true,
+    "shape": "square",
+    "stars": true,
+    "summary": true
+  },
+  "fonts": {
+    "body": "inter",
+    "heading": "fraunces",
+    "headingWeight": 500,
+    "scale": 1
+  },
+  "logo": {
+    "icon": {
+      "alt": {},
+      "decorative": true,
+      "height": 64,
+      "src": "/images/cookie-icon.svg",
+      "width": 64
+    },
+    "image": null,
+    "widthDesktop": 140,
+    "widthMobile": 100
+  },
+  "schemes": {
+    "dark": {
+      "accent": "#fdf8f1",
+      "background": "#2b1d14",
+      "border": "#5a4636",
+      "muted": "#e4d8ca",
+      "onAccent": "#2b1d14",
+      "text": "#fdf8f1"
+    },
+    "plain": {
+      "accent": "#8a4b20",
+      "background": "#fffdf9",
+      "border": "#e3d8c8",
+      "muted": "#5c4a3d",
+      "onAccent": "#ffffff",
+      "text": "#2b1d14"
+    },
+    "tint": {
+      "accent": "#8a4b20",
+      "background": "#f5efe6",
+      "border": "#ddd0bd",
+      "muted": "#5c4a3d",
+      "onAccent": "#ffffff",
+      "text": "#2b1d14"
+    }
+  },
+  "shape": {
+    "borderWidth": 1,
+    "buttonRadius": 24,
+    "radius": 12
+  },
+  "spacing": {
+    "modules": "normal",
+    "pageWidth": 1200
+  }
+}

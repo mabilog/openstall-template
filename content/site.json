@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "name": "Cookie Shop",
+  "countries": {
+    "default": "CA"
+  },
+  "email": "",
+  "languages": {
+    "default": "en",
+    "enabled": [
+      "en",
+      "fr"
+    ]
+  },
+  "menus": [
+    {
+      "id": "main",
+      "name": "Main",
+      "links": [
+        {
+          "id": "link-shop",
+          "children": [
+            {
+              "id": "link-cookies",
+              "label": {
+                "en": "All cookies",
+                "fr": "Tous les biscuits"
+              },
+              "link": {
+                "collectionId": "cookies",
+                "kind": "collection"
+              }
+            },
+            {
+              "id": "link-classics",
+              "label": {
+                "en": "Classics",
+                "fr": "Les classiques"
+              },
+              "link": {
+                "collectionId": "classics",
+                "kind": "collection"
+              }
+            },
+            {
+              "id": "link-warm-spices",
+              "label": {
+                "en": "Warm spices",
+                "fr": "Épices chaudes"
+              },
+              "link": {
+                "collectionId": "warm-spices",
+                "kind": "collection"
+              }
+            }
+          ],
+          "label": {
+            "en": "Shop",
+            "fr": "Boutique"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "shop"
+          }
+        },
+        {
+          "id": "link-about",
+          "children": [],
+          "label": {
+            "en": "About",
+            "fr": "À propos"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "about"
+          }
+        },
+        {
+          "id": "link-shipping",
+          "children": [],
+          "label": {
+            "en": "Shipping",
+            "fr": "Livraison"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "shipping"
+          }
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "links": [
+        {
+          "id": "link-footer-shipping",
+          "children": [],
+          "label": {
+            "en": "Shipping",
+            "fr": "Livraison"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "shipping"
+          }
+        },
+        {
+          "id": "link-returns",
+          "children": [],
+          "label": {
+            "en": "Returns",
+            "fr": "Retours"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "returns"
+          }
+        },
+        {
+          "id": "link-privacy",
+          "children": [],
+          "label": {
+            "en": "Privacy",
+            "fr": "Confidentialité"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "privacy"
+          }
+        },
+        {
+          "id": "link-terms",
+          "children": [],
+          "label": {
+            "en": "Terms",
+            "fr": "Conditions"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "terms"
+          }
+        }
+      ]
+    }
+  ],
+  "redirects": [],
+  "shipping": {
+    "CAD": {
+      "flat": 1000,
+      "freeFrom": 10000
+    },
+    "USD": {
+      "flat": 1000,
+      "freeFrom": 10000
+    }
+  }
+}

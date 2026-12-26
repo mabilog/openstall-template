@@ -1,0 +1,53 @@
+@layer modules {
+  .quantity {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: start;
+  }
+
+  .quantity label {
+    font-weight: 600;
+  }
+
+  .box {
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-button);
+    display: inline-flex;
+  }
+
+  .box :is(button, input) {
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    height: 44px;
+    text-align: center;
+  }
+
+  .box button {
+    cursor: pointer;
+    font-size: 20px;
+    width: 44px;
+  }
+
+  .box button[aria-disabled="true"] {
+    cursor: default;
+    opacity: 0.4;
+  }
+
+  .box input {
+    appearance: textfield;
+    padding: 0;
+    width: 48px;
+  }
+
+  .box input::-webkit-inner-spin-button {
+    appearance: none;
+  }
+
+  .box :is(button, input):focus-visible {
+    border-radius: var(--radius-button);
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+  }
+}

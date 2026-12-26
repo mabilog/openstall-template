@@ -1,0 +1,54 @@
+@layer modules {
+  .multicolumn {
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .grid {
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .multicolumn[data-columns="2"] {
+    --columns: 2;
+  }
+
+  .multicolumn[data-columns="3"] {
+    --columns: 3;
+  }
+
+  .multicolumn[data-columns="4"] {
+    --columns: 4;
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .multicolumn[data-align="center"] .column {
+    --block-align: center;
+    text-align: center;
+  }
+
+  @media (max-width: 1023.98px) {
+    .multicolumn[data-columns="4"] {
+      --columns: 2;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .grid {
+      gap: 32px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .multicolumn[data-columns-mobile="2"] .grid {
+      gap: 28px 18px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}

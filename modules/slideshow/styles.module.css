@@ -1,0 +1,135 @@
+@layer modules {
+  .slideshow[data-align="center"] {
+    --block-align: center;
+    text-align: center;
+  }
+
+  .row {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+  }
+
+  @media (scripting: enabled) {
+    .row {
+      scrollbar-width: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .row {
+      scroll-behavior: smooth;
+    }
+  }
+
+  .slides {
+    display: flex;
+    min-height: var(--height, 460px);
+  }
+
+  .slideshow[data-height="small"] {
+    --height: 320px;
+  }
+
+  .slideshow[data-height="large"] {
+    --height: 620px;
+  }
+
+  /* Its place is kept, so nothing jumps when the buttons appear. */
+  .controls {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    justify-content: center;
+    min-height: 64px;
+    padding: var(--space-3) var(--gutter);
+  }
+
+  @media (scripting: none) {
+    .controls {
+      display: none;
+    }
+  }
+
+  .marks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .marks button {
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    display: grid;
+    font: inherit;
+    height: 32px;
+    min-width: 28px;
+    padding: 0;
+    place-items: center;
+  }
+
+  .marks[data-marks="dots"] button::before {
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    content: "";
+    height: 12px;
+    width: 12px;
+  }
+
+  .marks[data-marks="dots"] [aria-current]::before {
+    background: currentColor;
+  }
+
+  .marks[data-marks="numbers"] [aria-current] {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .arrow {
+    background: none;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    color: inherit;
+    cursor: pointer;
+    display: grid;
+    height: 40px;
+    padding: 0;
+    place-items: center;
+    width: 40px;
+  }
+
+  .arrow[data-step]::before {
+    border-bottom: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    content: "";
+    height: 8px;
+    rotate: -45deg;
+    translate: -2px 0;
+    width: 8px;
+  }
+
+  .arrow[data-step="-1"]::before {
+    rotate: 135deg;
+    translate: 2px 0;
+  }
+
+  .slideshow button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  .row:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: -3px;
+  }
+
+  @media (max-width: 767.98px) {
+    .slideshow {
+      --height: 420px;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+@layer modules {
+  .cards > li {
+    min-width: 0;
+  }
+
+  .button {
+    justify-self: var(--block-align, start);
+  }
+
+  section[data-align="center"] .button {
+    justify-self: center;
+  }
+
+  @media (max-width: 767.98px) {
+    /* The next card shows at the edge, so people see that there is more. */
+    .cards[data-swipe="yes"] {
+      gap: var(--space-4);
+      grid-auto-columns: calc(86% / var(--columns-mobile, 1));
+      grid-auto-flow: column;
+      grid-template-columns: none;
+      margin-inline: calc(-1 * var(--gutter));
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      padding: var(--space-1) var(--gutter);
+      scroll-padding-inline: var(--gutter);
+      scroll-snap-type: x mandatory;
+    }
+
+    .cards[data-swipe="yes"] > li {
+      scroll-snap-align: start;
+    }
+  }
+}

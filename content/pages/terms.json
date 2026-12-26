@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "terms",
+  "slug": "terms",
+  "title": {
+    "en": "Terms",
+    "fr": "Conditions"
+  },
+  "modules": [
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-terms",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-terms",
+              "level": "h1",
+              "text": {
+                "en": "Terms",
+                "fr": "Conditions"
+              },
+              "textSize": {
+                "desktop": 40,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-terms",
+              "text": {
+                "en": "<p><strong>Replace before launch.</strong> This is an example, not legal advice.</p><p>Say who runs the store, where it is, and how to reach you.</p><h3>Orders</h3><p>An order by email is a request. It is final when we confirm it and agree on payment.</p><h3>Prices</h3><p>Prices are in Canadian dollars for Canada and in US dollars for the United States. Say here which taxes are included.</p><h3>Allergens</h3><p>Say which allergens your kitchen handles.</p>",
+                "fr": "<p><strong>À remplacer avant le lancement.</strong> Ceci est un exemple, pas un conseil juridique.</p><p>Dites qui tient la boutique, où elle se trouve et comment vous joindre.</p><h3>Commandes</h3><p>Une commande par courriel est une demande. Elle est définitive quand nous la confirmons et convenons du paiement.</p><h3>Prix</h3><p>Les prix sont en dollars canadiens pour le Canada et en dollars américains pour les États-Unis. Dites ici quelles taxes sont comprises.</p><h3>Allergènes</h3><p>Dites quels allergènes se trouvent dans votre cuisine.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {},
+    "image": null
+  }
+}

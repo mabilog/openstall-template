@@ -1,0 +1,93 @@
+.field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.note,
+.wrong {
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.note {
+  color: #5c5c5c;
+}
+
+.wrong {
+  color: #a3201a;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.box {
+  border: 1px solid #7d7d77;
+  border-radius: 6px;
+  display: grid;
+  font: 12px/18px ui-monospace, Menlo, Consolas, monospace;
+  grid-template-columns: auto minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.box[data-wrong] {
+  border-color: #a3201a;
+}
+
+.box:focus-within {
+  outline: 2px solid #1f6f4a;
+  outline-offset: 2px;
+}
+
+/* Its height comes from the box beside it, and it scrolls with it. */
+.numbers {
+  background: #f3f3f1;
+  color: #5c5c5c;
+  contain: size;
+  min-width: 34px;
+  overflow: hidden;
+  padding: 8px 6px;
+  text-align: right;
+}
+
+.numbers span {
+  display: block;
+}
+
+.numbers span[data-wrong] {
+  background: #a3201a;
+  color: #fff;
+}
+
+.box textarea {
+  border: 0;
+  border-radius: 0;
+  display: block;
+  font: inherit;
+  min-width: 0;
+  outline: none;
+  padding: 8px;
+  resize: vertical;
+  tab-size: 2;
+  width: 100%;
+}
+
+.targets {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.targets button {
+  background: #fff;
+  border: 1px solid #7d7d77;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 4px 8px;
+}

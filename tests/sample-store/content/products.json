@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "chocolate-chip",
+      "slug": "chocolate-chip",
+      "name": {
+        "en": "Chocolate chip",
+        "fr": "Pépites de chocolat"
+      },
+      "badge": {
+        "en": "Favourite",
+        "fr": "Coup de cœur"
+      },
+      "description": {
+        "en": "<p>Brown butter dough with dark chocolate and a pinch of sea salt.</p>",
+        "fr": "<p>Pâte au beurre noisette, chocolat noir et une pincée de sel de mer.</p>"
+      },
+      "details": [
+        {
+          "id": "ingredients",
+          "title": {
+            "en": "Ingredients",
+            "fr": "Ingrédients"
+          },
+          "body": {
+            "en": "<p>Wheat flour, butter, dark chocolate, brown sugar, eggs, sea salt.</p>",
+            "fr": "<p>Farine de blé, beurre, chocolat noir, cassonade, œufs, sel de mer.</p>"
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "box",
+          "name": {
+            "en": "Box size",
+            "fr": "Format"
+          },
+          "values": [
+            {
+              "id": "six",
+              "label": {
+                "en": "Box of 6",
+                "fr": "Boîte de 6"
+              }
+            },
+            {
+              "id": "twelve",
+              "label": {
+                "en": "Box of 12",
+                "fr": "Boîte de 12"
+              }
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "alt": {
+            "en": "A round cookie with dark chocolate chips",
+            "fr": "Un biscuit rond aux pépites de chocolat noir"
+          },
+          "decorative": false,
+          "height": 400,
+          "src": "/images/chocolate-chip.svg",
+          "width": 400
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      },
+      "status": "active",
+      "summary": {
+        "en": "Brown butter dough with dark chocolate.",
+        "fr": "Pâte au beurre noisette et chocolat noir."
+      },
+      "variants": [
+        {
+          "id": "chocolate-chip-six",
+          "available": true,
+          "choice": {
+            "box": "six"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 1800,
+            "USD": 1400
+          },
+          "sku": "CHOC-06"
+        },
+        {
+          "id": "chocolate-chip-twelve",
+          "available": true,
+          "choice": {
+            "box": "twelve"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 3200,
+            "USD": 2500
+          },
+          "sku": "CHOC-12"
+        }
+      ]
+    },
+    {
+      "id": "oat-and-raisin",
+      "slug": "oat-and-raisin",
+      "name": {
+        "en": "Oat and raisin",
+        "fr": "Avoine et raisins"
+      },
+      "badge": null,
+      "description": {
+        "en": "<p>Chewy rolled oats, plump raisins and warm cinnamon.</p>",
+        "fr": "<p>Flocons d’avoine moelleux, raisins charnus et cannelle.</p>"
+      },
+      "details": [
+        {
+          "id": "ingredients",
+          "title": {
+            "en": "Ingredients",
+            "fr": "Ingrédients"
+          },
+          "body": {
+            "en": "<p>Rolled oats, wheat flour, butter, raisins, brown sugar, eggs, cinnamon.</p>",
+            "fr": "<p>Flocons d’avoine, farine de blé, beurre, raisins, cassonade, œufs, cannelle.</p>"
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "box",
+          "name": {
+            "en": "Box size",
+            "fr": "Format"
+          },
+          "values": [
+            {
+              "id": "six",
+              "label": {
+                "en": "Box of 6",
+                "fr": "Boîte de 6"
+              }
+            },
+            {
+              "id": "twelve",
+              "label": {
+                "en": "Box of 12",
+                "fr": "Boîte de 12"
+              }
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "alt": {
+            "en": "A round oat cookie with raisins",
+            "fr": "Un biscuit rond à l’avoine et aux raisins"
+          },
+          "decorative": false,
+          "height": 400,
+          "src": "/images/oat-and-raisin.svg",
+          "width": 400
+        }
+      ],
+      "publishedAt": "2026-12-08",
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      },
+      "status": "active",
+      "summary": {
+        "en": "Chewy rolled oats and plump raisins.",
+        "fr": "Flocons d’avoine moelleux et raisins charnus."
+      },
+      "variants": [
+        {
+          "id": "oat-and-raisin-six",
+          "available": true,
+          "choice": {
+            "box": "six"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 1800,
+            "USD": 1400
+          },
+          "sku": "OAT-06"
+        },
+        {
+          "id": "oat-and-raisin-twelve",
+          "available": true,
+          "choice": {
+            "box": "twelve"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 3200,
+            "USD": 2500
+          },
+          "sku": "OAT-12"
+        }
+      ]
+    },
+    {
+      "id": "ginger-snap",
+      "slug": "ginger-snap",
+      "name": {
+        "en": "Ginger snap",
+        "fr": "Croquant au gingembre"
+      },
+      "badge": null,
+      "description": {
+        "en": "<p>Crisp edges, dark molasses and plenty of fresh ginger.</p>",
+        "fr": "<p>Bords croustillants, mélasse noire et beaucoup de gingembre frais.</p>"
+      },
+      "details": [
+        {
+          "id": "ingredients",
+          "title": {
+            "en": "Ingredients",
+            "fr": "Ingrédients"
+          },
+          "body": {
+            "en": "<p>Wheat flour, butter, molasses, sugar, eggs, fresh ginger, cloves.</p>",
+            "fr": "<p>Farine de blé, beurre, mélasse, sucre, œufs, gingembre frais, clous de girofle.</p>"
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "box",
+          "name": {
+            "en": "Box size",
+            "fr": "Format"
+          },
+          "values": [
+            {
+              "id": "six",
+              "label": {
+                "en": "Box of 6",
+                "fr": "Boîte de 6"
+              }
+            },
+            {
+              "id": "twelve",
+              "label": {
+                "en": "Box of 12",
+                "fr": "Boîte de 12"
+              }
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "alt": {
+            "en": "A dark ginger cookie with a cracked, sugared top",
+            "fr": "Un biscuit foncé au gingembre, craquelé et sucré"
+          },
+          "decorative": false,
+          "height": 400,
+          "src": "/images/ginger-snap.svg",
+          "width": 400
+        }
+      ],
+      "publishedAt": "2026-12-15",
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      },
+      "status": "active",
+      "summary": {
+        "en": "Crisp edges, dark molasses, fresh ginger.",
+        "fr": "Bords croustillants, mélasse et gingembre frais."
+      },
+      "variants": [
+        {
+          "id": "ginger-snap-six",
+          "available": true,
+          "choice": {
+            "box": "six"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 1800,
+            "USD": 1400
+          },
+          "sku": "GING-06"
+        },
+        {
+          "id": "ginger-snap-twelve",
+          "available": true,
+          "choice": {
+            "box": "twelve"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 3200,
+            "USD": 2500
+          },
+          "sku": "GING-12"
+        }
+      ]
+    }
+  ]
+}

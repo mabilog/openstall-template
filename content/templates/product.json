@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 3,
+  "id": "product",
+  "modules": [
+    {
+      "type": "ProductDetails",
+      "props": {
+        "id": "ProductDetails-start",
+        "details": [
+          {
+            "type": "ProductTitle",
+            "props": {
+              "id": "ProductTitle-start",
+              "textSize": {
+                "desktop": 40,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ProductRating",
+            "props": {
+              "id": "ProductRating-start",
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ProductPrice",
+            "props": {
+              "id": "ProductPrice-start",
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "OptionPicker",
+            "props": {
+              "id": "OptionPicker-start",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Quantity",
+            "props": {
+              "id": "Quantity-start",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "AddToCart",
+            "props": {
+              "id": "AddToCart-start",
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ProductDescription",
+            "props": {
+              "id": "ProductDescription-start",
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ExtraDetails",
+            "props": {
+              "id": "ExtraDetails-start",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ProductSku",
+            "props": {
+              "id": "ProductSku-start",
+              "textSize": {
+                "desktop": 14,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "images": [
+          {
+            "type": "ProductImages",
+            "props": {
+              "id": "ProductImages-start",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "side": "left",
+        "size": "medium",
+        "sticky": "yes",
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "ProductReviews",
+      "props": {
+        "id": "ProductReviews-start",
+        "first": 6,
+        "heading": {
+          "en": "Reviews",
+          "fr": "Avis"
+        },
+        "showBars": "yes",
+        "showPhotos": "yes",
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "RelatedProducts",
+      "props": {
+        "id": "RelatedProducts-start",
+        "heading": {
+          "en": "You may also like",
+          "fr": "Vous aimerez aussi"
+        },
+        "most": 4,
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

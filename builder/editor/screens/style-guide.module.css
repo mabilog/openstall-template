@@ -1,0 +1,128 @@
+.guide {
+  overflow-x: clip;
+  padding-block: 48px 96px;
+}
+
+/* Classes only: a rule for every h2 or list would reach into the examples, and win from the store's own. */
+.title {
+  font-size: 1.8rem;
+}
+
+.code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+}
+
+.swatches,
+.icons,
+.spaces {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.part,
+.inner,
+.name {
+  display: grid;
+  gap: 24px;
+  margin-inline: auto;
+  max-width: 1200px;
+  padding-inline: 24px;
+  width: 100%;
+}
+
+.part + :is(.part, .wide),
+.wide + .part {
+  border-top: 1px solid var(--color-border);
+  margin-top: 64px;
+  padding-top: 40px;
+}
+
+.inner {
+  margin-bottom: 24px;
+}
+
+.module {
+  border-top: 1px solid var(--color-border);
+  margin-top: 40px;
+  padding-top: 24px;
+}
+
+.name {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.links a {
+  color: inherit;
+}
+
+.swatches,
+.icons {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+.swatches li,
+.icons li {
+  display: grid;
+  font-size: 0.9rem;
+  gap: 4px;
+}
+
+.swatch,
+.shape {
+  border: 1px solid #767676;
+  display: block;
+  height: 72px;
+}
+
+.shape {
+  background: var(--color-background);
+  border-color: var(--color-accent);
+  border-style: solid;
+}
+
+.font {
+  font-family: inherit;
+  font-size: 1.6rem;
+}
+
+.used {
+  font-weight: 600;
+}
+
+.sample {
+  font-size: 1.15rem;
+}
+
+.caption {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.spaces {
+  display: grid;
+  gap: 8px;
+}
+
+.spaces li {
+  align-items: center;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 150px auto 1fr;
+}
+
+.bar {
+  background: var(--color-accent);
+  display: block;
+  height: 16px;
+}

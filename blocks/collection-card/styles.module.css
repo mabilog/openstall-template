@@ -1,0 +1,21 @@
+@layer modules {
+  .card {
+    align-content: start;
+    color: inherit;
+    display: grid;
+    gap: var(--space-3);
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+    text-decoration: none;
+  }
+
+  .card :is(h2, h3) {
+    font-size: calc(20px * var(--text-scale, 1));
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+
+  .card:hover :is(h2, h3) {
+    text-decoration: underline;
+  }
+}

@@ -1,0 +1,13 @@
+@layer modules {
+  .gallery .images {
+    gap: var(--gap, var(--space-4));
+  }
+
+  .gallery[data-gap="small"] {
+    --gap: var(--space-1);
+  }
+
+  .gallery[data-gap="large"] {
+    --gap: var(--space-6);
+  }
+}

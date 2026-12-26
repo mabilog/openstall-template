@@ -1,0 +1,31 @@
+@layer modules {
+  .text {
+    color: var(--color-muted);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
+
+  .text > :is(p, ul, ol, h3, h4) {
+    margin: 0;
+  }
+
+  .text > * + :is(p, ul, ol, h3, h4) {
+    margin-top: 0.8em;
+  }
+
+  .text a {
+    color: inherit;
+  }
+
+  .text[data-align="left"] {
+    text-align: left;
+  }
+
+  .text[data-align="center"] {
+    text-align: center;
+  }
+
+  .text[data-align="right"] {
+    text-align: right;
+  }
+}

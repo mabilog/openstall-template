@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 3,
+  "id": "cart",
+  "modules": [
+    {
+      "type": "Cart",
+      "props": {
+        "id": "Cart-start",
+        "emptyLabel": {
+          "en": "Continue shopping",
+          "fr": "Poursuivre vos achats"
+        },
+        "emptyLink": {
+          "kind": "page",
+          "pageId": "home"
+        },
+        "emptyText": {
+          "en": "Your cart is empty.",
+          "fr": "Votre panier est vide."
+        },
+        "note": {
+          "en": "Online checkout is coming soon. Email us to order.",
+          "fr": "Le paiement en ligne arrive bientôt. Écrivez-nous pour commander."
+        },
+        "showEmail": "yes",
+        "showNote": "yes",
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

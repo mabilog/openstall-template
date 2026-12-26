@@ -1,0 +1,9 @@
+@layer modules {
+  .price {
+    line-height: 1.4;
+  }
+
+  .price s {
+    color: var(--color-muted);
+  }
+}

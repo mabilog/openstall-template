@@ -1,0 +1,54 @@
+@layer modules {
+  .picker {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .option {
+    border: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .option legend {
+    font-weight: 600;
+    margin-bottom: var(--space-2);
+    padding: 0;
+  }
+
+  .option label {
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-button);
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    padding: var(--space-2) var(--space-4);
+    position: relative;
+  }
+
+  .option input {
+    cursor: pointer;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    position: absolute;
+  }
+
+  .option label:has(:checked) {
+    background: var(--color-text);
+    border-color: var(--color-text);
+    color: var(--color-background);
+  }
+
+  .option [data-gone] {
+    text-decoration: line-through;
+  }
+
+  .option label:has(:focus-visible) {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+  }
+}

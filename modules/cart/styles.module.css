@@ -1,0 +1,226 @@
+@layer modules {
+  .cart {
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .inner {
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .inner h1 {
+    font-size: calc(40px * var(--text-scale, 1));
+    line-height: 1.15;
+    margin-bottom: var(--space-5);
+  }
+
+  .inner p {
+    margin: 0;
+  }
+
+  .loading {
+    color: var(--color-muted);
+  }
+
+  .empty {
+    display: grid;
+    gap: var(--space-5);
+    justify-items: start;
+  }
+
+  .removed {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-3);
+  }
+
+  .removed:has(button) {
+    margin-bottom: var(--space-5);
+  }
+
+  .columns {
+    align-items: start;
+    display: grid;
+    gap: var(--space-7);
+    grid-template-columns: minmax(0, 1fr) 340px;
+  }
+
+  .lines {
+    border-bottom: 1px solid var(--color-border);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .line {
+    align-items: start;
+    border-top: 1px solid var(--color-border);
+    display: grid;
+    gap: var(--space-3) var(--space-4);
+    grid-template-columns: 96px minmax(0, 1fr) 138px 96px;
+    padding-block: var(--space-4);
+  }
+
+  .photo img {
+    aspect-ratio: 1;
+    border-radius: var(--radius);
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .about {
+    display: grid;
+    gap: var(--space-1);
+    overflow-wrap: break-word;
+  }
+
+  .about h2 {
+    font-size: calc(18px * var(--text-scale, 1));
+    line-height: 1.3;
+  }
+
+  .about h2 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .about h2 a:hover {
+    text-decoration: underline;
+  }
+
+  .about p {
+    color: var(--color-muted);
+  }
+
+  .about .problem,
+  .problem {
+    border-inline-start: 3px solid currentColor;
+    color: inherit;
+    padding-inline-start: var(--space-3);
+  }
+
+  .controls {
+    display: grid;
+    gap: var(--space-2);
+    justify-items: center;
+  }
+
+  .sum {
+    font-weight: 600;
+    text-align: end;
+  }
+
+  .end,
+  .order,
+  .totals {
+    display: grid;
+    gap: var(--space-4);
+    margin: 0;
+  }
+
+  .totals {
+    gap: var(--space-2);
+  }
+
+  .totals > div {
+    display: flex;
+    gap: var(--space-4);
+    justify-content: space-between;
+  }
+
+  .totals dd {
+    margin: 0;
+  }
+
+  .totals .total {
+    border-top: 1px solid var(--color-border);
+    font-size: calc(18px * var(--text-scale, 1));
+    font-weight: 600;
+    padding-top: var(--space-2);
+  }
+
+  .button {
+    background: var(--color-accent);
+    border: var(--border-width) solid var(--color-accent);
+    border-radius: var(--radius-button);
+    color: var(--color-on-accent);
+    display: inline-block;
+    line-height: 1.2;
+    padding: 0.95em 1.9em;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .order > p > a {
+    color: inherit;
+    overflow-wrap: anywhere;
+  }
+
+  .copy {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .copy button {
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: var(--radius-button);
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    padding: var(--space-2) var(--space-4);
+  }
+
+  .order textarea {
+    background: var(--color-background);
+    border: 1px solid var(--color-muted);
+    color: inherit;
+    font: inherit;
+    width: 100%;
+  }
+
+  .controls > button,
+  .removed button {
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    min-height: 24px;
+    padding: var(--space-1) var(--space-2);
+    text-decoration: underline;
+  }
+
+  .cart :is(a, button, textarea):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 1023.98px) {
+    .columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .inner h1 {
+      font-size: calc(28px * var(--text-scale, 1));
+    }
+
+    .line {
+      grid-template-columns: 72px minmax(0, 1fr) auto;
+    }
+
+    .controls {
+      align-items: center;
+      display: flex;
+      grid-column: 2 / -1;
+      grid-row: 2;
+    }
+  }
+}

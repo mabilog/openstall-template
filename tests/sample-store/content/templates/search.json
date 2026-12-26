@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "id": "search",
+  "modules": [
+    {
+      "type": "SearchResults",
+      "props": {
+        "id": "SearchResults-start",
+        "emptyText": {
+          "en": "Try another word, or have a look at these.",
+          "fr": "Essayez un autre mot, ou jetez un œil à ceci."
+        },
+        "fallback": null,
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "collections": [
+    {
+      "id": "cookies",
+      "slug": "cookies",
+      "title": {
+        "en": "All cookies",
+        "fr": "Tous les biscuits"
+      },
+      "description": {
+        "en": "<p>Our three flavours, in boxes of 6 or 12.</p>",
+        "fr": "<p>Nos trois saveurs, en boîtes de 6 ou de 12.</p>"
+      },
+      "image": null,
+      "productIds": [
+        "chocolate-chip",
+        "oat-and-raisin",
+        "ginger-snap"
+      ],
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      }
+    }
+  ]
+}

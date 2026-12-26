@@ -1,0 +1,32 @@
+@layer modules {
+  .question {
+    border-bottom: 1px solid var(--color-border);
+    text-align: left;
+  }
+
+  .question summary {
+    cursor: pointer;
+    font-weight: 600;
+    min-height: 24px;
+    overflow-wrap: anywhere;
+    padding-block: var(--space-4);
+  }
+
+  .answer {
+    color: var(--color-muted);
+    overflow-wrap: break-word;
+    padding-bottom: var(--space-5);
+  }
+
+  .answer > * {
+    margin: 0;
+  }
+
+  .answer > * + * {
+    margin-top: 0.8em;
+  }
+
+  .answer a {
+    color: inherit;
+  }
+}

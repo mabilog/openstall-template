@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "id": "home",
+  "slug": "",
+  "title": {
+    "en": "Home",
+    "fr": "Accueil"
+  },
+  "modules": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-home",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-home",
+              "level": "h1",
+              "text": {
+                "en": "Fresh cookies, by the box",
+                "fr": "Des biscuits frais, à la boîte"
+              },
+              "textSize": {
+                "desktop": 60,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-home",
+              "text": {
+                "en": "<p>Three small-batch flavours, baked the day we ship them.</p>",
+                "fr": "<p>Trois saveurs en petites fournées, cuites le jour de l’envoi.</p>"
+              },
+              "textSize": {
+                "desktop": 19,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Button",
+            "props": {
+              "id": "Button-home",
+              "label": {
+                "en": "Shop the cookies",
+                "fr": "Voir les biscuits"
+              },
+              "link": {
+                "collectionId": "cookies",
+                "kind": "collection"
+              },
+              "look": "filled",
+              "textSize": {
+                "desktop": 15,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "darken": 40,
+        "height": "large",
+        "image": {
+          "alt": {
+            "en": "Three cookies on a plate, beside a glass of milk",
+            "fr": "Trois biscuits sur une assiette, à côté d’un verre de lait"
+          },
+          "decorative": false,
+          "height": 900,
+          "src": "/images/home-plate.svg",
+          "width": 1000
+        },
+        "imageMobile": null,
+        "imagePlace": "side",
+        "position": "middle-left",
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "FeaturedProducts",
+      "props": {
+        "id": "FeaturedProducts-home",
+        "title": {
+          "en": "Pick your box",
+          "fr": "Choisissez votre boîte"
+        },
+        "columns": 3,
+        "columnsMobile": 1,
+        "label": {
+          "en": "See the shop",
+          "fr": "Voir la boutique"
+        },
+        "link": {
+          "kind": "page",
+          "pageId": "shop"
+        },
+        "most": 3,
+        "products": {
+          "collectionId": "cookies",
+          "from": "collection"
+        },
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "swipe": "yes",
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "ImageWithText",
+      "props": {
+        "id": "ImageWithText-home",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-home-story",
+              "level": "h2",
+              "text": {
+                "en": "Mixed by hand, a tray at a time",
+                "fr": "Mélangés à la main, une plaque à la fois"
+              },
+              "textSize": {
+                "desktop": 34,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-home-story",
+              "text": {
+                "en": "<p>We brown the butter, rest the dough overnight and bake in small trays. It takes longer, and you can taste it.</p>",
+                "fr": "<p>Nous faisons brunir le beurre, laissons reposer la pâte toute la nuit et cuisons par petites plaques. C’est plus long, et ça se goûte.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Button",
+            "props": {
+              "id": "Button-home-story",
+              "label": {
+                "en": "Read our story",
+                "fr": "Lire notre histoire"
+              },
+              "link": {
+                "kind": "page",
+                "pageId": "about"
+              },
+              "look": "outline",
+              "textSize": {
+                "desktop": 15,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "image": {
+          "alt": {
+            "en": "A bowl of cookie dough with a whisk, two eggs and a bag of flour",
+            "fr": "Un bol de pâte à biscuits avec un fouet, deux œufs et un sac de farine"
+          },
+          "decorative": false,
+          "height": 900,
+          "src": "/images/mixing-bowl.svg",
+          "width": 1200
+        },
+        "imageWidth": "half",
+        "mobileFirst": "image",
+        "shape": "natural",
+        "side": "right",
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Multicolumn",
+      "props": {
+        "id": "Multicolumn-home",
+        "column1": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-home-one",
+              "name": {},
+              "icon": "wheat",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-home-one",
+              "level": "h3",
+              "text": {
+                "en": "Plain ingredients",
+                "fr": "Des ingrédients simples"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-home-one",
+              "text": {
+                "en": "<p>Butter, flour, sugar, eggs, and one good thing on top.</p>",
+                "fr": "<p>Du beurre, de la farine, du sucre, des œufs, et une bonne chose en plus.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "column2": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-home-two",
+              "name": {},
+              "icon": "cookie",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-home-two",
+              "level": "h3",
+              "text": {
+                "en": "Baked to order",
+                "fr": "Cuits sur commande"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-home-two",
+              "text": {
+                "en": "<p>Your box goes in the oven after you order it.</p>",
+                "fr": "<p>Votre boîte va au four après votre commande.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "column3": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-home-three",
+              "name": {},
+              "icon": "package",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-home-three",
+              "level": "h3",
+              "text": {
+                "en": "Packed with care",
+                "fr": "Emballés avec soin"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-home-three",
+              "text": {
+                "en": "<p>Wrapped in paper, in a box you can recycle.</p>",
+                "fr": "<p>Enveloppés de papier, dans une boîte recyclable.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "column4": [],
+        "columns": 3,
+        "columnsMobile": 1,
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Testimonials",
+      "props": {
+        "id": "Testimonials-home",
+        "title": {
+          "en": "What customers say",
+          "fr": "Ce que disent les clients"
+        },
+        "cards": [
+          {
+            "type": "Testimonial",
+            "props": {
+              "id": "Testimonial-home-one",
+              "name": {
+                "en": "Customer’s name",
+                "fr": "Nom du client"
+              },
+              "detail": {
+                "en": "Town",
+                "fr": "Ville"
+              },
+              "photo": null,
+              "quote": {
+                "en": "Replace with a real customer quote.",
+                "fr": "Remplacez par une vraie citation d’un client."
+              },
+              "stars": 0,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Testimonial",
+            "props": {
+              "id": "Testimonial-home-two",
+              "name": {
+                "en": "Customer’s name",
+                "fr": "Nom du client"
+              },
+              "detail": {
+                "en": "Town",
+                "fr": "Ville"
+              },
+              "photo": null,
+              "quote": {
+                "en": "Replace with a real customer quote.",
+                "fr": "Remplacez par une vraie citation d’un client."
+              },
+              "stars": 0,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Testimonial",
+            "props": {
+              "id": "Testimonial-home-three",
+              "name": {
+                "en": "Customer’s name",
+                "fr": "Nom du client"
+              },
+              "detail": {
+                "en": "Town",
+                "fr": "Ville"
+              },
+              "photo": null,
+              "quote": {
+                "en": "Replace with a real customer quote.",
+                "fr": "Remplacez par une vraie citation d’un client."
+              },
+              "stars": 0,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "columns": 3,
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Faq",
+      "props": {
+        "id": "Faq-home",
+        "title": {
+          "en": "Good to know",
+          "fr": "Bon à savoir"
+        },
+        "oneOpen": "no",
+        "openFirst": "yes",
+        "questions": [
+          {
+            "type": "Question",
+            "props": {
+              "id": "Question-home-order",
+              "answer": {
+                "en": "<p>Put your boxes in the cart, then send us the order from there. We write back to confirm it and to agree on payment.</p>",
+                "fr": "<p>Mettez vos boîtes dans le panier, puis envoyez-nous la commande à partir de là. Nous vous écrivons pour la confirmer et convenir du paiement.</p>"
+              },
+              "question": {
+                "en": "How do I order?",
+                "fr": "Comment commander ?"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Question",
+            "props": {
+              "id": "Question-home-keep",
+              "answer": {
+                "en": "<p>Each cookie’s page says how to store it and for how long. All of them freeze well.</p>",
+                "fr": "<p>La page de chaque biscuit dit comment le garder, et combien de temps. Tous se congèlent bien.</p>"
+              },
+              "question": {
+                "en": "How long do the cookies keep?",
+                "fr": "Combien de temps les biscuits se gardent-ils ?"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Question",
+            "props": {
+              "id": "Question-home-allergens",
+              "answer": {
+                "en": "<p>On each cookie’s page, under Allergens. Write to us before you order if you are not sure.</p>",
+                "fr": "<p>Sur la page de chaque biscuit, sous Allergènes. En cas de doute, écrivez-nous avant de commander.</p>"
+              },
+              "question": {
+                "en": "Where do I find the allergens?",
+                "fr": "Où trouver les allergènes ?"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Question",
+            "props": {
+              "id": "Question-home-where",
+              "answer": {
+                "en": "<p>Anywhere in Canada and the United States. The Shipping page has the rates.</p>",
+                "fr": "<p>Partout au Canada et aux États-Unis. Les frais sont à la page Livraison.</p>"
+              },
+              "question": {
+                "en": "Where do you ship?",
+                "fr": "Où livrez-vous ?"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {
+      "en": "Three small-batch cookies in boxes of 6 or 12, shipped across Canada and the United States.",
+      "fr": "Trois biscuits en petites fournées, en boîtes de 6 ou de 12, livrés partout au Canada et aux États-Unis."
+    },
+    "image": {
+      "alt": {
+        "en": "Three cookies on a plate, beside a glass of milk",
+        "fr": "Trois biscuits sur une assiette, à côté d’un verre de lait"
+      },
+      "decorative": false,
+      "height": 630,
+      "src": "/images/cookie-shop-social.webp",
+      "width": 1200
+    }
+  }
+}

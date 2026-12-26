@@ -1,0 +1,15 @@
+/* Puck makes each of the page's areas as tall as the window, which leaves blank bands around the header and footer. */
+[data-puck-dropzone^="root:"] {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+/* An empty page still needs somewhere to drop a module. */
+[data-puck-dropzone="root:modules"]:empty {
+  min-height: 240px !important;
+}
+
+/* Puck makes every slot as wide as its parent, so a slot that shares a row, as in the header, would take a row of its own. */
+[data-puck-dropzone]:not([data-puck-dropzone^="root:"], :empty) {
+  width: auto;
+}

@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": 1,
+  "id": "library",
+  "slug": "library",
+  "title": {
+    "en": "Library",
+    "fr": "Bibliothèque"
+  },
+  "hidden": true,
+  "modules": [
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-library",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library",
+              "level": "h1",
+              "text": {
+                "en": "Library",
+                "fr": "Bibliothèque"
+              },
+              "textSize": {
+                "desktop": 48,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library",
+              "text": {
+                "en": "<p>Every module that can stand on a page, for developers: to look at after a change, and for screenshots. No menu, search or site map leads here. Delete this page if you do not need it.</p>",
+                "fr": "<p>Tous les modules qui peuvent aller sur une page, pour les développeurs : à regarder après un changement, et pour les captures d’écran. Aucun menu, aucune recherche ni aucun plan du site ne mène ici. Supprimez cette page si elle ne vous sert pas.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Divider",
+            "props": {
+              "id": "Divider-library",
+              "thickness": 1,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Slideshow",
+      "props": {
+        "id": "Slideshow-library",
+        "height": "medium",
+        "marks": "numbers",
+        "seconds": 0,
+        "slides": [
+          {
+            "type": "Slide",
+            "props": {
+              "id": "Slide-library-rack",
+              "darken": 70,
+              "heading": {
+                "en": "Out of the oven",
+                "fr": "À la sortie du four"
+              },
+              "image": {
+                "alt": {
+                  "en": "Nine cookies on a cooling rack",
+                  "fr": "Neuf biscuits sur une grille à refroidir"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/cooling-rack.svg",
+                "width": 800
+              },
+              "imageMobile": null,
+              "label": {
+                "en": "See them all",
+                "fr": "Tout voir"
+              },
+              "link": {
+                "collectionId": "cookies",
+                "kind": "collection"
+              },
+              "text": {
+                "en": "Nine cookies, still warm.",
+                "fr": "Neuf biscuits encore chauds."
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Slide",
+            "props": {
+              "id": "Slide-library-gift",
+              "darken": 70,
+              "heading": {
+                "en": "Send a box",
+                "fr": "Offrez une boîte"
+              },
+              "image": {
+                "alt": {
+                  "en": "A cardboard box tied with a brown ribbon",
+                  "fr": "Une boîte en carton nouée d’un ruban brun"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/gift-box.svg",
+                "width": 800
+              },
+              "imageMobile": null,
+              "label": {
+                "en": "Pick a box",
+                "fr": "Choisir une boîte"
+              },
+              "link": {
+                "collectionId": "classics",
+                "kind": "collection"
+              },
+              "text": {
+                "en": "A ribbon costs nothing extra.",
+                "fr": "Le ruban est compris."
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Slide",
+            "props": {
+              "id": "Slide-library-ginger",
+              "darken": 70,
+              "heading": {
+                "en": "Warm spices",
+                "fr": "Épices chaudes"
+              },
+              "image": {
+                "alt": {
+                  "en": "Fresh ginger and three cinnamon sticks",
+                  "fr": "Du gingembre frais et trois bâtons de cannelle"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/ginger-and-cinnamon.svg",
+                "width": 800
+              },
+              "imageMobile": null,
+              "label": {
+                "en": "Taste them",
+                "fr": "Y goûter"
+              },
+              "link": {
+                "collectionId": "warm-spices",
+                "kind": "collection"
+              },
+              "text": {
+                "en": "Ginger, cinnamon and clove.",
+                "fr": "Gingembre, cannelle et clou de girofle."
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-library",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-hero",
+              "level": "h2",
+              "text": {
+                "en": "Text on a photo",
+                "fr": "Du texte sur une photo"
+              },
+              "textSize": {
+                "desktop": 44,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-hero",
+              "text": {
+                "en": "<p>It takes the dark colours.</p>",
+                "fr": "<p>Il prend les couleurs foncées.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Button",
+            "props": {
+              "id": "Button-library-hero",
+              "label": {
+                "en": "A button",
+                "fr": "Un bouton"
+              },
+              "link": {
+                "kind": "page",
+                "pageId": "home"
+              },
+              "look": "outline",
+              "textSize": {
+                "desktop": 15,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "darken": 70,
+        "height": "medium",
+        "image": {
+          "alt": {
+            "en": "Four trays of cookies on a wooden counter",
+            "fr": "Quatre plaques de biscuits sur un comptoir en bois"
+          },
+          "decorative": false,
+          "height": 900,
+          "src": "/images/bakery-trays.svg",
+          "width": 1600
+        },
+        "imageMobile": null,
+        "imagePlace": "background",
+        "position": "bottom-left",
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "ImageWithText",
+      "props": {
+        "id": "ImageWithText-library",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-image",
+              "level": "h2",
+              "text": {
+                "en": "Image with text",
+                "fr": "Image avec texte"
+              },
+              "textSize": {
+                "desktop": 32,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-image",
+              "text": {
+                "en": "<p>The photo can be on either side.</p>",
+                "fr": "<p>La photo peut être d’un côté ou de l’autre.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Button",
+            "props": {
+              "id": "Button-library-image",
+              "label": {
+                "en": "A button",
+                "fr": "Un bouton"
+              },
+              "link": {
+                "kind": "page",
+                "pageId": "home"
+              },
+              "look": "filled",
+              "textSize": {
+                "desktop": 15,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "image": {
+          "alt": {
+            "en": "Rolled dough with a wooden rolling pin",
+            "fr": "De la pâte étalée et un rouleau à pâtisserie en bois"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/rolling-pin.svg",
+          "width": 800
+        },
+        "imageWidth": "half",
+        "mobileFirst": "image",
+        "shape": "square",
+        "side": "left",
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Multicolumn",
+      "props": {
+        "id": "Multicolumn-library",
+        "column1": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-library-heart",
+              "name": {},
+              "icon": "heart",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-heart",
+              "level": "h3",
+              "text": {
+                "en": "Column 1",
+                "fr": "Colonne 1"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-heart",
+              "text": {
+                "en": "<p>An icon, a title and a text.</p>",
+                "fr": "<p>Une icône, un titre et un texte.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "column2": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-library-leaf",
+              "name": {},
+              "icon": "leaf",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-leaf",
+              "level": "h3",
+              "text": {
+                "en": "Column 2",
+                "fr": "Colonne 2"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-leaf",
+              "text": {
+                "en": "<p>An icon, a title and a text.</p>",
+                "fr": "<p>Une icône, un titre et un texte.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "column3": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-library-truck",
+              "name": {},
+              "icon": "truck",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-truck",
+              "level": "h3",
+              "text": {
+                "en": "Column 3",
+                "fr": "Colonne 3"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-truck",
+              "text": {
+                "en": "<p>An icon, a title and a text.</p>",
+                "fr": "<p>Une icône, un titre et un texte.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "column4": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-library-gift",
+              "name": {},
+              "icon": "gift",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-gift",
+              "level": "h3",
+              "text": {
+                "en": "Column 4",
+                "fr": "Colonne 4"
+              },
+              "textSize": {
+                "desktop": 22,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-gift",
+              "text": {
+                "en": "<p>An icon, a title and a text.</p>",
+                "fr": "<p>Une icône, un titre et un texte.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "columns": 4,
+        "columnsMobile": 2,
+        "style": {
+          "align": "center",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "VideoSection",
+      "props": {
+        "id": "VideoSection-library",
+        "title": {
+          "en": "A video",
+          "fr": "Une vidéo"
+        },
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "video": [
+          {
+            "type": "Video",
+            "props": {
+              "id": "Video-library",
+              "title": {
+                "en": "Big Buck Bunny, an open film by the Blender Foundation",
+                "fr": "Big Buck Bunny, un film libre de la Fondation Blender"
+              },
+              "cover": {
+                "alt": {
+                  "en": "Four trays of cookies on a wooden counter",
+                  "fr": "Quatre plaques de biscuits sur un comptoir en bois"
+                },
+                "decorative": false,
+                "height": 900,
+                "src": "/images/bakery-trays.svg",
+                "width": 1600
+              },
+              "video": {
+                "id": "aqz-KE-bpKQ",
+                "service": "youtube",
+                "start": 0
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "CustomSection",
+      "props": {
+        "id": "CustomSection-library",
+        "blocks": [
+          {
+            "type": "Icon",
+            "props": {
+              "id": "Icon-library-custom",
+              "name": {},
+              "icon": "sparkles",
+              "size": 48,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-library-custom",
+              "level": "h2",
+              "text": {
+                "en": "Custom section",
+                "fr": "Section libre"
+              },
+              "textSize": {
+                "desktop": 32,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-library-custom",
+              "text": {
+                "en": "<p>Any blocks, in any order.</p>",
+                "fr": "<p>Les blocs que vous voulez, dans l’ordre que vous voulez.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-library-custom",
+              "image": {
+                "alt": {
+                  "en": "A cardboard box tied with a brown ribbon",
+                  "fr": "Une boîte en carton nouée d’un ruban brun"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/gift-box.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "style": {
+                "width": "narrow"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Spacer",
+            "props": {
+              "id": "Spacer-library",
+              "height": "medium",
+              "heightMobile": "small",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ShippingRates",
+            "props": {
+              "id": "ShippingRates-library",
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Button",
+            "props": {
+              "id": "Button-library-custom",
+              "label": {
+                "en": "A button",
+                "fr": "Un bouton"
+              },
+              "link": {
+                "kind": "page",
+                "pageId": "home"
+              },
+              "look": "filled",
+              "textSize": {
+                "desktop": 15,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "direction": "column",
+        "gap": "medium",
+        "style": {
+          "align": "center",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Gallery",
+      "props": {
+        "id": "Gallery-library",
+        "title": {
+          "en": "Gallery",
+          "fr": "Galerie"
+        },
+        "columns": 3,
+        "columnsMobile": 2,
+        "enlarge": "yes",
+        "gap": "medium",
+        "images": [
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-library-oats",
+              "image": {
+                "alt": {
+                  "en": "A glass jar of rolled oats",
+                  "fr": "Un bocal en verre rempli de flocons d’avoine"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/oat-jar.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-library-bowl",
+              "image": {
+                "alt": {
+                  "en": "A bowl of cookie dough with a whisk, two eggs and a bag of flour",
+                  "fr": "Un bol de pâte à biscuits avec un fouet, deux œufs et un sac de farine"
+                },
+                "decorative": false,
+                "height": 900,
+                "src": "/images/mixing-bowl.svg",
+                "width": 1200
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-library-rack",
+              "image": {
+                "alt": {
+                  "en": "Nine cookies on a cooling rack",
+                  "fr": "Neuf biscuits sur une grille à refroidir"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/cooling-rack.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "shape": "square",
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "FeaturedProducts",
+      "props": {
+        "id": "FeaturedProducts-library",
+        "title": {
+          "en": "Featured products",
+          "fr": "Produits en vedette"
+        },
+        "columns": 3,
+        "columnsMobile": 2,
+        "label": {},
+        "link": null,
+        "most": 4,
+        "products": {
+          "from": "chosen",
+          "productIds": [
+            "ginger-snap",
+            "chocolate-chip",
+            "oat-and-raisin"
+          ]
+        },
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "swipe": "no",
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "CollectionList",
+      "props": {
+        "id": "CollectionList-library",
+        "title": {
+          "en": "Collection list",
+          "fr": "Liste de collections"
+        },
+        "cards": [
+          {
+            "type": "CollectionCard",
+            "props": {
+              "id": "CollectionCard-library-cookies",
+              "collection": {
+                "collectionId": "cookies",
+                "kind": "collection"
+              },
+              "image": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CollectionCard",
+            "props": {
+              "id": "CollectionCard-library-classics",
+              "collection": {
+                "collectionId": "classics",
+                "kind": "collection"
+              },
+              "image": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CollectionCard",
+            "props": {
+              "id": "CollectionCard-library-warm-spices",
+              "collection": {
+                "collectionId": "warm-spices",
+                "kind": "collection"
+              },
+              "image": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "columns": 3,
+        "columnsMobile": 2,
+        "shape": "square",
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Testimonials",
+      "props": {
+        "id": "Testimonials-library",
+        "title": {
+          "en": "What customers say",
+          "fr": "Ce que disent les clients"
+        },
+        "cards": [
+          {
+            "type": "Testimonial",
+            "props": {
+              "id": "Testimonial-library-one",
+              "name": {
+                "en": "Customer’s name",
+                "fr": "Nom du client"
+              },
+              "detail": {
+                "en": "Town",
+                "fr": "Ville"
+              },
+              "photo": null,
+              "quote": {
+                "en": "Replace with a real customer quote.",
+                "fr": "Remplacez par une vraie citation d’un client."
+              },
+              "stars": 0,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Testimonial",
+            "props": {
+              "id": "Testimonial-library-two",
+              "name": {
+                "en": "Customer’s name",
+                "fr": "Nom du client"
+              },
+              "detail": {
+                "en": "Town",
+                "fr": "Ville"
+              },
+              "photo": null,
+              "quote": {
+                "en": "Replace with a real customer quote.",
+                "fr": "Remplacez par une vraie citation d’un client."
+              },
+              "stars": 0,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "columns": 2,
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Faq",
+      "props": {
+        "id": "Faq-library",
+        "title": {
+          "en": "Questions and answers",
+          "fr": "Questions et réponses"
+        },
+        "oneOpen": "no",
+        "openFirst": "no",
+        "questions": [
+          {
+            "type": "Question",
+            "props": {
+              "id": "Question-library-order",
+              "answer": {
+                "en": "<p>Put your boxes in the cart, then send us the order from there. We write back to confirm it and to agree on payment.</p>",
+                "fr": "<p>Mettez vos boîtes dans le panier, puis envoyez-nous la commande à partir de là. Nous vous écrivons pour la confirmer et convenir du paiement.</p>"
+              },
+              "question": {
+                "en": "How do I order?",
+                "fr": "Comment commander ?"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Question",
+            "props": {
+              "id": "Question-library-keep",
+              "answer": {
+                "en": "<p>Each cookie’s page says how to store it and for how long. All of them freeze well.</p>",
+                "fr": "<p>La page de chaque biscuit dit comment le garder, et combien de temps. Tous se congèlent bien.</p>"
+              },
+              "question": {
+                "en": "How long do the cookies keep?",
+                "fr": "Combien de temps les biscuits se gardent-ils ?"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {},
+    "image": null
+  }
+}

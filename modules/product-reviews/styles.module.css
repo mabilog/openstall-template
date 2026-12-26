@@ -1,0 +1,253 @@
+@layer modules {
+  .reviews {
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .inner {
+    display: grid;
+    gap: var(--space-5);
+    grid-template-columns: minmax(0, 1fr);
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .inner h2 {
+    font-size: calc(28px * var(--text-scale, 1));
+    line-height: 1.2;
+  }
+
+  .inner p {
+    margin: 0;
+  }
+
+  .summary {
+    display: grid;
+    gap: var(--space-4);
+    max-width: 420px;
+  }
+
+  .bars,
+  .list {
+    display: grid;
+    gap: var(--space-2);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .bars li {
+    align-items: center;
+    display: grid;
+    gap: var(--space-3);
+    grid-template-columns: auto 1fr 3ch;
+  }
+
+  .bar {
+    border: 1px solid var(--color-muted);
+    height: 10px;
+  }
+
+  .bar span {
+    background: currentColor;
+    display: block;
+    height: 100%;
+  }
+
+  .list {
+    gap: 0;
+  }
+
+  .list > li {
+    border-top: 1px solid var(--color-border);
+    padding-block: var(--space-5);
+  }
+
+  .review {
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .by {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-3);
+    overflow-wrap: anywhere;
+  }
+
+  .by time {
+    color: var(--color-muted);
+  }
+
+  .text {
+    max-width: 65ch;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
+  }
+
+  .photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .photos button {
+    width: 96px;
+  }
+
+  .photos img {
+    aspect-ratio: 1;
+    border-radius: var(--radius);
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .hint {
+    color: var(--color-muted);
+  }
+
+  .write,
+  .form,
+  .field {
+    display: grid;
+    gap: var(--space-2);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .write,
+  .form {
+    gap: var(--space-5);
+  }
+
+  .form {
+    max-width: 560px;
+  }
+
+  .form[hidden] {
+    display: none;
+  }
+
+  /* The form is made of JavaScript. */
+  @media (scripting: none) {
+    .write {
+      display: none;
+    }
+  }
+
+  .form fieldset {
+    border: 0;
+    margin: 0;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .form :is(legend, .field > label) {
+    font-weight: 700;
+    padding: 0;
+  }
+
+  .choose {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .choose label {
+    cursor: pointer;
+    padding: 6px;
+    position: relative;
+  }
+
+  .choose input {
+    cursor: pointer;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    position: absolute;
+  }
+
+  .choose svg {
+    display: block;
+  }
+
+  .choose label:has(:focus-visible) {
+    outline: 2px solid currentColor;
+  }
+
+  .field :is(input, textarea) {
+    background: var(--color-background);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    box-sizing: border-box;
+    color: inherit;
+    font: inherit;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    width: 100%;
+  }
+
+  .problem {
+    border-inline-start: 3px solid currentColor;
+    overflow-wrap: anywhere;
+    padding-inline-start: var(--space-3);
+  }
+
+  .chosen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .chosen li {
+    display: grid;
+    gap: var(--space-1);
+    grid-template-columns: minmax(0, 1fr);
+    width: 104px;
+  }
+
+  .chosen img {
+    aspect-ratio: 1;
+    border-radius: var(--radius);
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .form .chosen button {
+    padding-inline: var(--space-1);
+    width: 100%;
+  }
+
+  .form .send {
+    background: var(--color-accent);
+    border: var(--border-width) solid var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  .form .send[aria-disabled="true"] {
+    cursor: default;
+  }
+
+  .chosen button,
+  .send,
+  .more {
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: var(--radius-button);
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    justify-self: start;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-5);
+  }
+
+  .reviews :is(button, input, textarea, .thanks, .list > li):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}

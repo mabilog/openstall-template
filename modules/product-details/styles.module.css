@@ -1,0 +1,62 @@
+@layer modules {
+  .product {
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .columns {
+    display: grid;
+    gap: var(--space-6) var(--space-7);
+    grid-template-columns: var(--images, 1fr) var(--details, 1fr);
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .product[data-size="small"] {
+    --images: 2fr;
+    --details: 3fr;
+  }
+
+  .product[data-size="large"] {
+    --images: 3fr;
+    --details: 2fr;
+  }
+
+  .images,
+  .details {
+    min-width: 0;
+  }
+
+  .product[data-side="right"] .columns {
+    grid-template-columns: var(--details, 1fr) var(--images, 1fr);
+  }
+
+  .product[data-side="right"] .images {
+    order: 1;
+  }
+
+  .slot {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  @media (min-width: 1024px) {
+    .product[data-sticky="yes"] .details {
+      align-self: start;
+      position: sticky;
+      top: var(--space-5);
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .columns,
+    .product[data-side="right"] .columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* On a phone the photos always come first. */
+    .product[data-side="right"] .images {
+      order: 0;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+@layer modules {
+  .logo {
+    min-width: 0;
+  }
+
+  .link {
+    color: inherit;
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 20px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+  }
+
+  .image {
+    display: block;
+    height: auto;
+    max-width: 100%;
+    width: var(--logo-desktop);
+  }
+
+  .link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 767.98px) {
+    .image {
+      width: var(--logo-mobile);
+    }
+  }
+}

@@ -1,0 +1,5 @@
+@layer modules {
+  .list:not([data-editing], :has([data-block="collection-card"])) {
+    display: none;
+  }
+}

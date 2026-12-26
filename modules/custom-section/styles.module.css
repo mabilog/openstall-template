@@ -1,0 +1,33 @@
+@layer modules {
+  .custom .blocks {
+    gap: var(--gap, var(--space-5));
+  }
+
+  .custom[data-gap="small"] {
+    --gap: var(--space-3);
+  }
+
+  .custom[data-gap="large"] {
+    --gap: var(--space-7);
+  }
+
+  .custom[data-direction="row"] .blocks {
+    align-items: center;
+    flex-flow: row wrap;
+  }
+
+  .custom[data-direction="row"][data-align="center"] .blocks {
+    justify-content: center;
+  }
+
+  /* Words and photos share the line. A button or an icon takes only what it needs. */
+  .custom[data-direction="row"] .blocks > :is([data-block="heading"], [data-block="text"], [data-block="image"], [data-block="shipping-rates"], [data-block="video"]) {
+    flex: 1 1 220px;
+    min-width: 0;
+  }
+
+  /* A line of its own. */
+  .custom[data-direction="row"] .blocks > :is([data-block="divider"], [data-block="spacer"]) {
+    flex: 1 0 100%;
+  }
+}

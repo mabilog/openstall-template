@@ -1,0 +1,154 @@
+/* What many modules share: the band, its middle, a title and the shapes of photos. */
+@layer modules {
+  .section {
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .inner {
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: minmax(0, 1fr);
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .title {
+    font-size: calc(32px * var(--text-scale, 1));
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  .blocks {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    min-width: 0;
+  }
+
+  .section[data-align="center"] :is(.blocks, .title) {
+    --block-align: center;
+    text-align: center;
+  }
+
+  /* As many columns as asked, fewer on a tablet, and one or two on a phone. */
+  .columns {
+    display: grid;
+    gap: var(--space-6) var(--space-5);
+    grid-template-columns: repeat(var(--columns, 3), minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .section[data-columns="1"] {
+    --columns: 1;
+  }
+
+  .section[data-columns="2"] {
+    --columns: 2;
+  }
+
+  .section[data-columns="4"] {
+    --columns: 4;
+  }
+
+  .section[data-columns="5"] {
+    --columns: 5;
+  }
+
+  .shape {
+    border-radius: var(--radius);
+    display: block;
+    overflow: hidden;
+  }
+
+  .shape img {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+
+  .shape:not([data-shape="natural"]) img {
+    object-fit: cover;
+  }
+
+  .shape[data-shape="square"] :is(img, .placeholder) {
+    aspect-ratio: 1;
+  }
+
+  .shape[data-shape="portrait"] :is(img, .placeholder) {
+    aspect-ratio: 4 / 5;
+  }
+
+  .shape[data-shape="landscape"] :is(img, .placeholder) {
+    aspect-ratio: 3 / 2;
+  }
+
+  .shape[data-shape="circle"] {
+    border-radius: 50%;
+  }
+
+  .shape[data-shape="circle"] :is(img, .placeholder) {
+    aspect-ratio: 1;
+  }
+
+  /* A photo behind text, darkened by --darken, from 0 to 1. */
+  .darkened {
+    isolation: isolate;
+    overflow: clip;
+    position: relative;
+  }
+
+  .darkened::before {
+    background: var(--color-background);
+    content: "";
+    inset: 0;
+    opacity: var(--darken);
+    position: absolute;
+    z-index: -1;
+  }
+
+  .behind {
+    height: 100%;
+    inset: 0;
+    object-fit: cover;
+    position: absolute;
+    width: 100%;
+    z-index: -2;
+  }
+
+  .placeholder {
+    align-items: center;
+    aspect-ratio: 4 / 3;
+    background: var(--color-border);
+    color: var(--color-muted);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .section :is(a, button, summary):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 1023.98px) {
+    .section:is([data-columns="4"], [data-columns="5"]) {
+      --columns: 3;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .title {
+      font-size: calc(26px * var(--text-scale, 1));
+    }
+
+    .columns {
+      grid-template-columns: repeat(var(--columns-mobile, 1), minmax(0, 1fr));
+    }
+
+    .section[data-columns-mobile="2"] {
+      --columns-mobile: 2;
+    }
+  }
+}

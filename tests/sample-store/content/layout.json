@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "after": [
+    {
+      "type": "Footer",
+      "props": {
+        "id": "Footer-store",
+        "blocks": [
+          {
+            "type": "Menu",
+            "props": {
+              "id": "Menu-footer",
+              "look": "list",
+              "menu": "footer",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "smallPrint": {
+          "en": "Cookie Shop. A sample store.",
+          "fr": "Cookie Shop. Une boutique d’exemple."
+        },
+        "style": {
+          "scheme": "dark"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "before": [
+    {
+      "type": "Header",
+      "props": {
+        "id": "Header-store",
+        "blocks": [
+          {
+            "type": "Search",
+            "props": {
+              "id": "Search-header",
+              "look": "icon",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CartLink",
+            "props": {
+              "id": "CartLink-header",
+              "look": "icon",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "logo": [
+          {
+            "type": "Logo",
+            "props": {
+              "id": "Logo-header",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "panel": [
+          {
+            "type": "Menu",
+            "props": {
+              "id": "Menu-header",
+              "look": "row",
+              "menu": "main",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "LanguageSwitcher",
+            "props": {
+              "id": "LanguageSwitcher-header",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CountrySwitcher",
+            "props": {
+              "id": "CountrySwitcher-header",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+@layer modules {
+  .video {
+    display: grid;
+    gap: var(--space-2);
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+    width: 100%;
+  }
+
+  .frame {
+    aspect-ratio: 16 / 9;
+    background: var(--color-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .frame[data-tall] {
+    aspect-ratio: 9 / 16;
+    margin-inline: auto;
+    max-width: 400px;
+  }
+
+  .frame iframe {
+    border: 0;
+    display: block;
+    height: 100%;
+    width: 100%;
+  }
+
+  .frame button {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    display: grid;
+    height: 100%;
+    padding: 0;
+    place-items: center;
+    width: 100%;
+  }
+
+  .frame button > * {
+    grid-area: 1 / 1;
+  }
+
+  .frame img {
+    display: block;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .play {
+    background: var(--color-background);
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    color: var(--color-text);
+    display: grid;
+    height: 72px;
+    place-items: center;
+    width: 72px;
+  }
+
+  .frame button:focus-visible {
+    outline: 3px solid var(--color-text);
+    outline-offset: -3px;
+  }
+
+  .frame button:focus-visible .play {
+    outline: 3px solid var(--color-background);
+    outline-offset: 3px;
+  }
+}

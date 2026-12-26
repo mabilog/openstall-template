@@ -1,0 +1,29 @@
+@layer modules {
+  .links {
+    align-content: start;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .links[hidden] {
+    display: none;
+  }
+
+  .links a {
+    align-items: center;
+    color: inherit;
+    display: flex;
+    height: 44px;
+    justify-content: center;
+    width: 44px;
+  }
+
+  .links a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+  }
+}

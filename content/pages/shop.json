@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "shop",
+  "slug": "shop",
+  "title": {
+    "en": "Shop",
+    "fr": "Boutique"
+  },
+  "modules": [
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-shop",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-shop",
+              "level": "h1",
+              "text": {
+                "en": "The shop",
+                "fr": "La boutique"
+              },
+              "textSize": {
+                "desktop": 48,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-shop",
+              "text": {
+                "en": "<p>Every cookie comes in a box of 6 or 12.</p>",
+                "fr": "<p>Chaque biscuit se vend en boîte de 6 ou de 12.</p>"
+              },
+              "textSize": {
+                "desktop": 18,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "center",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "CollectionList",
+      "props": {
+        "id": "CollectionList-shop",
+        "title": {
+          "en": "Browse by taste",
+          "fr": "Choisir selon vos goûts"
+        },
+        "cards": [
+          {
+            "type": "CollectionCard",
+            "props": {
+              "id": "CollectionCard-shop-cookies",
+              "collection": {
+                "collectionId": "cookies",
+                "kind": "collection"
+              },
+              "image": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CollectionCard",
+            "props": {
+              "id": "CollectionCard-shop-classics",
+              "collection": {
+                "collectionId": "classics",
+                "kind": "collection"
+              },
+              "image": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CollectionCard",
+            "props": {
+              "id": "CollectionCard-shop-warm-spices",
+              "collection": {
+                "collectionId": "warm-spices",
+                "kind": "collection"
+              },
+              "image": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "columns": 3,
+        "columnsMobile": 1,
+        "shape": "square",
+        "style": {
+          "align": "left",
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "FeaturedProducts",
+      "props": {
+        "id": "FeaturedProducts-shop",
+        "title": {
+          "en": "All our cookies",
+          "fr": "Tous nos biscuits"
+        },
+        "columns": 3,
+        "columnsMobile": 1,
+        "label": {},
+        "link": null,
+        "most": 12,
+        "products": {
+          "from": "all"
+        },
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "swipe": "no",
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {
+      "en": "All our cookies, in boxes of 6 or 12.",
+      "fr": "Tous nos biscuits, en boîtes de 6 ou de 12."
+    },
+    "image": null
+  }
+}

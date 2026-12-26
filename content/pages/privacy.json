@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "privacy",
+  "slug": "privacy",
+  "title": {
+    "en": "Privacy",
+    "fr": "Confidentialité"
+  },
+  "modules": [
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-privacy",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-privacy",
+              "level": "h1",
+              "text": {
+                "en": "Privacy",
+                "fr": "Confidentialité"
+              },
+              "textSize": {
+                "desktop": 40,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-privacy",
+              "text": {
+                "en": "<p><strong>Replace before launch.</strong> This is an example, not legal advice.</p><p>This store has no accounts and uses no tracking.</p><h3>What stays in your browser</h3><p>Your country and your cart are kept in your own browser, so that prices and your cart are right on your next visit. They are not sent to us. Clear the site data in your browser to remove them.</p><h3>Orders by email</h3><p>When you order by email, your own email app sends us your order and whatever you write in it. We use it to answer you and to prepare your order.</p><h3>Reviews</h3><p>When you write a review, you send us the name to show, your stars, your text, its language and your photos. Your review waits in private storage until we check it. If we approve it, all of that becomes public on the product’s page, with the date. If we do not, it is deleted. To have a review removed, write to us with the name of the product and the name on the review. Older versions of the site’s files may still hold it.</p><h3>Videos</h3><p>Videos are on YouTube. A page with a video may load its picture from YouTube, and pressing play loads the player. YouTube’s own privacy rules then apply.</p>",
+                "fr": "<p><strong>À remplacer avant le lancement.</strong> Ceci est un exemple, pas un conseil juridique.</p><p>Cette boutique n’a pas de comptes et ne fait aucun suivi.</p><h3>Ce qui reste dans votre navigateur</h3><p>Votre pays et votre panier sont gardés dans votre propre navigateur, pour que les prix et le panier soient justes à votre prochaine visite. Ils ne nous sont pas envoyés. Pour les supprimer, effacez les données du site dans votre navigateur.</p><h3>Commandes par courriel</h3><p>Quand vous commandez par courriel, votre propre application nous envoie votre commande et ce que vous y écrivez. Nous nous en servons pour vous répondre et préparer votre commande.</p><h3>Avis</h3><p>Quand vous écrivez un avis, vous nous envoyez le nom à afficher, vos étoiles, votre texte, sa langue et vos photos. Votre avis attend dans un espace privé jusqu’à ce que nous l’ayons vérifié. Si nous l’approuvons, tout cela devient public sur la page du produit, avec la date. Sinon, il est supprimé. Pour faire retirer un avis, écrivez-nous avec le nom du produit et le nom affiché sur l’avis. D’anciennes versions des fichiers du site peuvent encore le contenir.</p><h3>Vidéos</h3><p>Les vidéos sont sur YouTube. Une page avec une vidéo peut charger son image depuis YouTube, et lancer la lecture charge le lecteur. Les règles de confidentialité de YouTube s’appliquent alors.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {},
+    "image": null
+  }
+}

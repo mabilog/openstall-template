@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "name": "Cookie Shop",
+  "countries": {
+    "default": "CA"
+  },
+  "email": "",
+  "languages": {
+    "default": "en",
+    "enabled": [
+      "en",
+      "fr"
+    ]
+  },
+  "menus": [
+    {
+      "id": "main",
+      "name": "Main",
+      "links": [
+        {
+          "id": "link-home",
+          "children": [],
+          "label": {
+            "en": "Home",
+            "fr": "Accueil"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "home"
+          }
+        },
+        {
+          "id": "link-shipping",
+          "children": [],
+          "label": {
+            "en": "Shipping",
+            "fr": "Livraison"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "shipping"
+          }
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "links": [
+        {
+          "id": "link-privacy",
+          "children": [],
+          "label": {
+            "en": "Privacy",
+            "fr": "Confidentialité"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "privacy"
+          }
+        },
+        {
+          "id": "link-terms",
+          "children": [],
+          "label": {
+            "en": "Terms",
+            "fr": "Conditions"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "terms"
+          }
+        },
+        {
+          "id": "link-returns",
+          "children": [],
+          "label": {
+            "en": "Returns",
+            "fr": "Retours"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "returns"
+          }
+        },
+        {
+          "id": "link-footer-shipping",
+          "children": [],
+          "label": {
+            "en": "Shipping",
+            "fr": "Livraison"
+          },
+          "link": {
+            "kind": "page",
+            "pageId": "shipping"
+          }
+        }
+      ]
+    }
+  ],
+  "redirects": [],
+  "shipping": {
+    "CAD": {
+      "flat": 1000,
+      "freeFrom": 10000
+    },
+    "USD": {
+      "flat": 1000,
+      "freeFrom": 10000
+    }
+  }
+}

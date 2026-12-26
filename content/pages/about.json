@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "id": "about",
+  "slug": "about",
+  "title": {
+    "en": "About",
+    "fr": "À propos"
+  },
+  "modules": [
+    {
+      "type": "Hero",
+      "props": {
+        "id": "Hero-about",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-about",
+              "level": "h1",
+              "text": {
+                "en": "A small kitchen with a big oven",
+                "fr": "Une petite cuisine, un grand four"
+              },
+              "textSize": {
+                "desktop": 52,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-about",
+              "text": {
+                "en": "<p>Three recipes, made well.</p>",
+                "fr": "<p>Trois recettes, bien faites.</p>"
+              },
+              "textSize": {
+                "desktop": 19,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "darken": 80,
+        "height": "medium",
+        "image": {
+          "alt": {
+            "en": "Four trays of cookies on a wooden counter",
+            "fr": "Quatre plaques de biscuits sur un comptoir en bois"
+          },
+          "decorative": false,
+          "height": 900,
+          "src": "/images/bakery-trays.svg",
+          "width": 1600
+        },
+        "imageMobile": null,
+        "imagePlace": "background",
+        "position": "middle-center",
+        "style": {
+          "align": "center",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-about",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-about-story",
+              "level": "h2",
+              "text": {
+                "en": "Our story",
+                "fr": "Notre histoire"
+              },
+              "textSize": {
+                "desktop": 34,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-about-story",
+              "text": {
+                "en": "<p><strong>Replace before launch.</strong> This is a sample story. Tell people who you are, how you started and what you care about.</p><p>We began with one recipe and a borrowed mixer. Friends asked for a second box, then their friends did. Today we bake three cookies, and we would rather make those three better than add a fourth.</p>",
+                "fr": "<p><strong>À remplacer avant le lancement.</strong> Cette histoire est un exemple. Dites qui vous êtes, comment vous avez commencé et ce qui compte pour vous.</p><p>Nous avons commencé avec une seule recette et un batteur emprunté. Des amis ont voulu une deuxième boîte, puis leurs amis aussi. Aujourd’hui, nous faisons trois biscuits, et nous préférons les améliorer plutôt que d’en ajouter un quatrième.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Divider",
+            "props": {
+              "id": "Divider-about",
+              "thickness": 1,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Button",
+            "props": {
+              "id": "Button-about",
+              "label": {
+                "en": "Shop the cookies",
+                "fr": "Voir les biscuits"
+              },
+              "link": {
+                "collectionId": "cookies",
+                "kind": "collection"
+              },
+              "look": "filled",
+              "textSize": {
+                "desktop": 15,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Gallery",
+      "props": {
+        "id": "Gallery-about",
+        "title": {
+          "en": "In the kitchen",
+          "fr": "Dans la cuisine"
+        },
+        "columns": 3,
+        "columnsMobile": 2,
+        "enlarge": "yes",
+        "gap": "medium",
+        "images": [
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-about-rack",
+              "image": {
+                "alt": {
+                  "en": "Nine cookies on a cooling rack",
+                  "fr": "Neuf biscuits sur une grille à refroidir"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/cooling-rack.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-about-pin",
+              "image": {
+                "alt": {
+                  "en": "Rolled dough with a wooden rolling pin",
+                  "fr": "De la pâte étalée et un rouleau à pâtisserie en bois"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/rolling-pin.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-about-oats",
+              "image": {
+                "alt": {
+                  "en": "A glass jar of rolled oats",
+                  "fr": "Un bocal en verre rempli de flocons d’avoine"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/oat-jar.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-about-ginger",
+              "image": {
+                "alt": {
+                  "en": "Fresh ginger and three cinnamon sticks",
+                  "fr": "Du gingembre frais et trois bâtons de cannelle"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/ginger-and-cinnamon.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-about-gift",
+              "image": {
+                "alt": {
+                  "en": "A cardboard box tied with a brown ribbon",
+                  "fr": "Une boîte en carton nouée d’un ruban brun"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/gift-box.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Image",
+            "props": {
+              "id": "Image-about-stack",
+              "image": {
+                "alt": {
+                  "en": "Five chocolate chip cookies in a stack",
+                  "fr": "Cinq biscuits aux pépites de chocolat empilés"
+                },
+                "decorative": false,
+                "height": 800,
+                "src": "/images/chocolate-chip-stack.svg",
+                "width": 800
+              },
+              "link": null,
+              "shape": "natural",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "shape": "square",
+        "style": {
+          "align": "left",
+          "scheme": "tint"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {
+      "en": "Who bakes our cookies, and how.",
+      "fr": "Qui fait nos biscuits, et comment."
+    },
+    "image": null
+  }
+}

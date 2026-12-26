@@ -1,0 +1,20 @@
+name: Release check
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      # The merged result, so a publish made after release:prepare is noticed.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run release:check

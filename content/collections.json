@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "collections": [
+    {
+      "id": "cookies",
+      "slug": "cookies",
+      "title": {
+        "en": "All cookies",
+        "fr": "Tous les biscuits"
+      },
+      "description": {
+        "en": "<p>Our three flavours, in boxes of 6 or 12.</p>",
+        "fr": "<p>Nos trois saveurs, en boîtes de 6 ou de 12.</p>"
+      },
+      "image": {
+        "alt": {
+          "en": "Nine cookies on a cooling rack",
+          "fr": "Neuf biscuits sur une grille à refroidir"
+        },
+        "decorative": false,
+        "height": 800,
+        "src": "/images/cooling-rack.svg",
+        "width": 800
+      },
+      "productIds": [
+        "chocolate-chip",
+        "oat-and-raisin",
+        "ginger-snap"
+      ],
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      }
+    },
+    {
+      "id": "classics",
+      "slug": "classics",
+      "title": {
+        "en": "Classics",
+        "fr": "Les classiques"
+      },
+      "description": {
+        "en": "<p>The two everybody knows.</p>",
+        "fr": "<p>Les deux que tout le monde connaît.</p>"
+      },
+      "image": {
+        "alt": {
+          "en": "A glass jar of rolled oats",
+          "fr": "Un bocal en verre rempli de flocons d’avoine"
+        },
+        "decorative": false,
+        "height": 800,
+        "src": "/images/oat-jar.svg",
+        "width": 800
+      },
+      "productIds": [
+        "chocolate-chip",
+        "oat-and-raisin"
+      ],
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      }
+    },
+    {
+      "id": "warm-spices",
+      "slug": "warm-spices",
+      "title": {
+        "en": "Warm spices",
+        "fr": "Épices chaudes"
+      },
+      "description": {
+        "en": "<p>Ginger, cinnamon and clove.</p>",
+        "fr": "<p>Gingembre, cannelle et clou de girofle.</p>"
+      },
+      "image": {
+        "alt": {
+          "en": "Fresh ginger and three cinnamon sticks",
+          "fr": "Du gingembre frais et trois bâtons de cannelle"
+        },
+        "decorative": false,
+        "height": 800,
+        "src": "/images/ginger-and-cinnamon.svg",
+        "width": 800
+      },
+      "productIds": [
+        "ginger-snap",
+        "oat-and-raisin"
+      ],
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      }
+    }
+  ]
+}

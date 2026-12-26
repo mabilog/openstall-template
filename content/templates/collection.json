@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 3,
+  "id": "collection",
+  "modules": [
+    {
+      "type": "CollectionGrid",
+      "props": {
+        "id": "CollectionGrid-start",
+        "columns": 3,
+        "columnsMobile": 2,
+        "order": "relevant",
+        "perPage": 12,
+        "sorting": "yes",
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

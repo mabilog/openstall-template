@@ -1,0 +1,230 @@
+.dialog {
+  background: #fff;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgb(0 0 0 / 0.28);
+  color: #1d1d1b;
+  font: 14px/1.45 system-ui, sans-serif;
+  margin: auto;
+  max-height: 86dvh;
+  max-width: 92vw;
+  overflow: auto;
+  padding: 0;
+  width: 560px;
+}
+
+.dialog[data-wide] {
+  width: 1240px;
+}
+
+.dialog::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}
+
+.dialogHead {
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #d8d8d4;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.dialogHead h2 {
+  font-size: 16px;
+}
+
+.dialogBody {
+  display: grid;
+  gap: 14px;
+  padding: 18px 20px 22px;
+}
+
+.dialog :is(button, input, select),
+.card button {
+  background: #fff;
+  border: 1px solid #7d7d77;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+  padding: 6px 12px;
+}
+
+.dialog button,
+.card button {
+  cursor: pointer;
+}
+
+.dialog button:disabled {
+  border-color: #c4c4be;
+  color: #6f6f6a;
+  cursor: default;
+}
+
+.dialog .primary,
+.card .primary {
+  background: #1f6f4a;
+  border-color: #1f6f4a;
+  color: #fff;
+}
+
+.dialog .primary:disabled {
+  background: #e4e4e0;
+  border-color: #c4c4be;
+  color: #6f6f6a;
+}
+
+.dialog :is(button, a, input, select):focus-visible,
+.card button:focus-visible {
+  outline: 2px solid #1f6f4a;
+  outline-offset: 2px;
+}
+
+.dialog h3 {
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+.list {
+  display: grid;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.list > li {
+  align-items: center;
+  border-bottom: 1px solid #e4e4e0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  padding: 9px 0;
+}
+
+.grow {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.tag {
+  background: #ecece8;
+  border-radius: 4px;
+  font-size: 12px;
+  padding: 2px 7px;
+}
+
+.note {
+  color: #5c5c58;
+  font-size: 13px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.error {
+  background: #fdeceb;
+  border-left: 3px solid #b3261e;
+  color: #7a1a14;
+  overflow-wrap: anywhere;
+  padding: 10px 12px;
+}
+
+.photos {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.photos li {
+  display: grid;
+  gap: 6px;
+}
+
+.photos img {
+  aspect-ratio: 4 / 3;
+  background: #f3f3f1;
+  display: block;
+  object-fit: contain;
+  width: 100%;
+}
+
+.photos .pick {
+  padding: 4px;
+}
+
+.columns {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.versions {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 340px 1fr;
+}
+
+.frame {
+  border: 1px solid #d8d8d4;
+  height: 62dvh;
+  width: 100%;
+}
+
+.banner {
+  background: #fff4d6;
+  padding: 8px 12px;
+}
+
+.card {
+  display: grid;
+  font: 16px/1.5 system-ui, sans-serif;
+  gap: 16px;
+  justify-items: start;
+  margin: 18vh auto 0;
+  max-width: 420px;
+  padding: 24px;
+}
+
+.card h1 {
+  font-size: 24px;
+}
+
+.screen {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.texts {
+  border-top: 1px solid #d8d8d4;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+  padding-block: 12px;
+}
+
+.wrong {
+  color: #8a3a12;
+  font-size: 13px;
+  margin: 0;
+}
+
+.wrong:empty {
+  display: none;
+}

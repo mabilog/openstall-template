@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "chocolate-chip",
+      "slug": "chocolate-chip",
+      "name": {
+        "en": "Chocolate chip",
+        "fr": "Pépites de chocolat"
+      },
+      "badge": {
+        "en": "Favourite",
+        "fr": "Coup de cœur"
+      },
+      "description": {
+        "en": "<p>Crisp at the edge, soft in the middle. We brown the butter first, then fold in chunks of dark chocolate and finish each cookie with a pinch of sea salt.</p><p>Good warm: five minutes in a low oven brings back the first day.</p>",
+        "fr": "<p>Croustillant au bord, tendre au milieu. Nous faisons d’abord brunir le beurre, puis nous ajoutons des morceaux de chocolat noir et une pincée de sel de mer sur chaque biscuit.</p><p>Bon tiède : cinq minutes au four doux, et c’est comme au premier jour.</p>"
+      },
+      "details": [
+        {
+          "id": "ingredients",
+          "title": {
+            "en": "Ingredients",
+            "fr": "Ingrédients"
+          },
+          "body": {
+            "en": "<p><strong>Replace before launch.</strong> Made-up sample data.</p><p>Wheat flour, butter, dark chocolate (cocoa mass, sugar, cocoa butter, soy lecithin), brown sugar, eggs, baking soda, sea salt.</p>",
+            "fr": "<p><strong>À remplacer avant le lancement.</strong> Données d’exemple inventées.</p><p>Farine de blé, beurre, chocolat noir (pâte de cacao, sucre, beurre de cacao, lécithine de soya), cassonade, œufs, bicarbonate de soude, sel de mer.</p>"
+          }
+        },
+        {
+          "id": "allergens",
+          "title": {
+            "en": "Allergens",
+            "fr": "Allergènes"
+          },
+          "body": {
+            "en": "<p><strong>Replace before launch.</strong> Made-up sample data.</p><p>Contains wheat, milk, eggs and soy. May contain nuts.</p>",
+            "fr": "<p><strong>À remplacer avant le lancement.</strong> Données d’exemple inventées.</p><p>Contient : blé, lait, œufs et soya. Peut contenir des noix.</p>"
+          }
+        },
+        {
+          "id": "storage",
+          "title": {
+            "en": "Storage",
+            "fr": "Conservation"
+          },
+          "body": {
+            "en": "<p>In a closed tin at room temperature, up to five days. In the freezer, up to three months.</p>",
+            "fr": "<p>Dans une boîte fermée à la température ambiante, jusqu’à cinq jours. Au congélateur, jusqu’à trois mois.</p>"
+          }
+        },
+        {
+          "id": "net-weight",
+          "title": {
+            "en": "Net weight",
+            "fr": "Poids net"
+          },
+          "body": {
+            "en": "<p>Box of 6: 360 g. Box of 12: 720 g.</p>",
+            "fr": "<p>Boîte de 6 : 360 g. Boîte de 12 : 720 g.</p>"
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "box",
+          "name": {
+            "en": "Box size",
+            "fr": "Format"
+          },
+          "values": [
+            {
+              "id": "six",
+              "label": {
+                "en": "Box of 6",
+                "fr": "Boîte de 6"
+              }
+            },
+            {
+              "id": "twelve",
+              "label": {
+                "en": "Box of 12",
+                "fr": "Boîte de 12"
+              }
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "alt": {
+            "en": "A round chocolate chip cookie",
+            "fr": "Un biscuit rond aux pépites de chocolat"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/chocolate-chip.svg",
+          "width": 800
+        },
+        {
+          "alt": {
+            "en": "Five cookies in a stack: chocolate chip cookie",
+            "fr": "Cinq biscuits empilés : aux pépites de chocolat"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/chocolate-chip-stack.svg",
+          "width": 800
+        },
+        {
+          "alt": {
+            "en": "Six cookies in an open box: chocolate chip cookie",
+            "fr": "Six biscuits dans une boîte ouverte : aux pépites de chocolat"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/chocolate-chip-box.svg",
+          "width": 800
+        }
+      ],
+      "publishedAt": "2026-10-01",
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      },
+      "status": "active",
+      "summary": {
+        "en": "Brown butter dough with dark chocolate.",
+        "fr": "Pâte au beurre noisette et chocolat noir."
+      },
+      "variants": [
+        {
+          "id": "chocolate-chip-six",
+          "available": true,
+          "choice": {
+            "box": "six"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 1800,
+            "USD": 1400
+          },
+          "sku": "CHOC-06"
+        },
+        {
+          "id": "chocolate-chip-twelve",
+          "available": true,
+          "choice": {
+            "box": "twelve"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 3200,
+            "USD": 2500
+          },
+          "sku": "CHOC-12"
+        }
+      ]
+    },
+    {
+      "id": "oat-and-raisin",
+      "slug": "oat-and-raisin",
+      "name": {
+        "en": "Oat and raisin",
+        "fr": "Avoine et raisins"
+      },
+      "badge": null,
+      "description": {
+        "en": "<p>A thick, chewy cookie full of rolled oats. The raisins soak in warm water before they go in, so they stay plump, and there is just enough cinnamon.</p><p>The one to have with coffee.</p>",
+        "fr": "<p>Un biscuit épais et moelleux, plein de flocons d’avoine. Les raisins trempent dans l’eau tiède avant d’être ajoutés, pour rester charnus, avec juste assez de cannelle.</p><p>Celui qui va avec le café.</p>"
+      },
+      "details": [
+        {
+          "id": "ingredients",
+          "title": {
+            "en": "Ingredients",
+            "fr": "Ingrédients"
+          },
+          "body": {
+            "en": "<p><strong>Replace before launch.</strong> Made-up sample data.</p><p>Rolled oats, wheat flour, butter, raisins, brown sugar, eggs, cinnamon, baking soda, salt.</p>",
+            "fr": "<p><strong>À remplacer avant le lancement.</strong> Données d’exemple inventées.</p><p>Flocons d’avoine, farine de blé, beurre, raisins secs, cassonade, œufs, cannelle, bicarbonate de soude, sel.</p>"
+          }
+        },
+        {
+          "id": "allergens",
+          "title": {
+            "en": "Allergens",
+            "fr": "Allergènes"
+          },
+          "body": {
+            "en": "<p><strong>Replace before launch.</strong> Made-up sample data.</p><p>Contains wheat, oats, milk and eggs. May contain nuts and soy.</p>",
+            "fr": "<p><strong>À remplacer avant le lancement.</strong> Données d’exemple inventées.</p><p>Contient : blé, avoine, lait et œufs. Peut contenir des noix et du soya.</p>"
+          }
+        },
+        {
+          "id": "storage",
+          "title": {
+            "en": "Storage",
+            "fr": "Conservation"
+          },
+          "body": {
+            "en": "<p>In a closed tin at room temperature, up to seven days. In the freezer, up to three months.</p>",
+            "fr": "<p>Dans une boîte fermée à la température ambiante, jusqu’à sept jours. Au congélateur, jusqu’à trois mois.</p>"
+          }
+        },
+        {
+          "id": "net-weight",
+          "title": {
+            "en": "Net weight",
+            "fr": "Poids net"
+          },
+          "body": {
+            "en": "<p>Box of 6: 390 g. Box of 12: 780 g.</p>",
+            "fr": "<p>Boîte de 6 : 390 g. Boîte de 12 : 780 g.</p>"
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "box",
+          "name": {
+            "en": "Box size",
+            "fr": "Format"
+          },
+          "values": [
+            {
+              "id": "six",
+              "label": {
+                "en": "Box of 6",
+                "fr": "Boîte de 6"
+              }
+            },
+            {
+              "id": "twelve",
+              "label": {
+                "en": "Box of 12",
+                "fr": "Boîte de 12"
+              }
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "alt": {
+            "en": "A round oat and raisin cookie",
+            "fr": "Un biscuit rond à l’avoine et aux raisins"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/oat-and-raisin.svg",
+          "width": 800
+        },
+        {
+          "alt": {
+            "en": "Five cookies in a stack: oat and raisin cookie",
+            "fr": "Cinq biscuits empilés : à l’avoine et aux raisins"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/oat-and-raisin-stack.svg",
+          "width": 800
+        },
+        {
+          "alt": {
+            "en": "Six cookies in an open box: oat and raisin cookie",
+            "fr": "Six biscuits dans une boîte ouverte : à l’avoine et aux raisins"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/oat-and-raisin-box.svg",
+          "width": 800
+        }
+      ],
+      "publishedAt": "2026-11-01",
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      },
+      "status": "active",
+      "summary": {
+        "en": "Chewy oats, plump raisins and cinnamon.",
+        "fr": "Avoine moelleuse, raisins charnus et cannelle."
+      },
+      "variants": [
+        {
+          "id": "oat-and-raisin-six",
+          "available": true,
+          "choice": {
+            "box": "six"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 1800,
+            "USD": 1400
+          },
+          "sku": "OAT-06"
+        },
+        {
+          "id": "oat-and-raisin-twelve",
+          "available": true,
+          "choice": {
+            "box": "twelve"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 3200,
+            "USD": 2500
+          },
+          "sku": "OAT-12"
+        }
+      ]
+    },
+    {
+      "id": "ginger-snap",
+      "slug": "ginger-snap",
+      "name": {
+        "en": "Ginger snap",
+        "fr": "Biscuit au gingembre"
+      },
+      "badge": {
+        "en": "New",
+        "fr": "Nouveau"
+      },
+      "description": {
+        "en": "<p>Thin and crisp, with a real snap. Ground ginger, cinnamon and clove, dark molasses, and a roll in coarse sugar before the oven.</p><p>Dip it in milk if you like it softer.</p>",
+        "fr": "<p>Mince et bien croquant. Gingembre moulu, cannelle et clou de girofle, mélasse foncée, puis un passage dans le gros sucre avant le four.</p><p>Trempez-le dans du lait si vous l’aimez plus tendre.</p>"
+      },
+      "details": [
+        {
+          "id": "ingredients",
+          "title": {
+            "en": "Ingredients",
+            "fr": "Ingrédients"
+          },
+          "body": {
+            "en": "<p><strong>Replace before launch.</strong> Made-up sample data.</p><p>Wheat flour, butter, sugar, molasses, eggs, ginger, cinnamon, clove, baking soda, salt.</p>",
+            "fr": "<p><strong>À remplacer avant le lancement.</strong> Données d’exemple inventées.</p><p>Farine de blé, beurre, sucre, mélasse, œufs, gingembre, cannelle, clou de girofle, bicarbonate de soude, sel.</p>"
+          }
+        },
+        {
+          "id": "allergens",
+          "title": {
+            "en": "Allergens",
+            "fr": "Allergènes"
+          },
+          "body": {
+            "en": "<p><strong>Replace before launch.</strong> Made-up sample data.</p><p>Contains wheat, milk and eggs. May contain nuts and soy.</p>",
+            "fr": "<p><strong>À remplacer avant le lancement.</strong> Données d’exemple inventées.</p><p>Contient : blé, lait et œufs. Peut contenir des noix et du soya.</p>"
+          }
+        },
+        {
+          "id": "storage",
+          "title": {
+            "en": "Storage",
+            "fr": "Conservation"
+          },
+          "body": {
+            "en": "<p>In a closed tin at room temperature, up to fourteen days. In the freezer, up to three months.</p>",
+            "fr": "<p>Dans une boîte fermée à la température ambiante, jusqu’à quatorze jours. Au congélateur, jusqu’à trois mois.</p>"
+          }
+        },
+        {
+          "id": "net-weight",
+          "title": {
+            "en": "Net weight",
+            "fr": "Poids net"
+          },
+          "body": {
+            "en": "<p>Box of 6: 270 g. Box of 12: 540 g.</p>",
+            "fr": "<p>Boîte de 6 : 270 g. Boîte de 12 : 540 g.</p>"
+          }
+        }
+      ],
+      "options": [
+        {
+          "id": "box",
+          "name": {
+            "en": "Box size",
+            "fr": "Format"
+          },
+          "values": [
+            {
+              "id": "six",
+              "label": {
+                "en": "Box of 6",
+                "fr": "Boîte de 6"
+              }
+            },
+            {
+              "id": "twelve",
+              "label": {
+                "en": "Box of 12",
+                "fr": "Boîte de 12"
+              }
+            }
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "alt": {
+            "en": "A round ginger snap",
+            "fr": "Un biscuit rond au gingembre"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/ginger-snap.svg",
+          "width": 800
+        },
+        {
+          "alt": {
+            "en": "Five cookies in a stack: ginger snap",
+            "fr": "Cinq biscuits empilés : au gingembre"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/ginger-snap-stack.svg",
+          "width": 800
+        },
+        {
+          "alt": {
+            "en": "Six cookies in an open box: ginger snap",
+            "fr": "Six biscuits dans une boîte ouverte : au gingembre"
+          },
+          "decorative": false,
+          "height": 800,
+          "src": "/images/ginger-snap-box.svg",
+          "width": 800
+        }
+      ],
+      "publishedAt": "2026-12-01",
+      "seo": {
+        "title": {},
+        "description": {},
+        "image": null
+      },
+      "status": "active",
+      "summary": {
+        "en": "Thin, crisp and warm with ginger and molasses.",
+        "fr": "Mince et croquant, au gingembre et à la mélasse."
+      },
+      "variants": [
+        {
+          "id": "ginger-snap-six",
+          "available": true,
+          "choice": {
+            "box": "six"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 1800,
+            "USD": 1400
+          },
+          "sku": "GING-06"
+        },
+        {
+          "id": "ginger-snap-twelve",
+          "available": true,
+          "choice": {
+            "box": "twelve"
+          },
+          "compareAt": {
+            "CAD": null,
+            "USD": null
+          },
+          "price": {
+            "CAD": 3200,
+            "USD": 2500
+          },
+          "sku": "GING-12"
+        }
+      ]
+    }
+  ]
+}

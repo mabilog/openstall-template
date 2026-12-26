@@ -1,0 +1,103 @@
+@layer modules {
+  .hero {
+    display: grid;
+    min-height: var(--hero-height);
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .inner {
+    align-items: center;
+    display: grid;
+    gap: 48px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    margin-inline: auto;
+    max-width: var(--page-width);
+    width: 100%;
+  }
+
+  .hero[data-height="small"] {
+    --hero-height: 320px;
+  }
+
+  .hero[data-height="medium"] {
+    --hero-height: 460px;
+  }
+
+  .hero[data-height="large"] {
+    --hero-height: 620px;
+  }
+
+  .content {
+    min-width: 0;
+  }
+
+  .blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .hero[data-align="center"] .blocks {
+    --block-align: center;
+    text-align: center;
+  }
+
+  .image {
+    display: block;
+    height: auto;
+    justify-self: center;
+    max-width: 440px;
+    width: 100%;
+  }
+
+  .inner:not(:has(.image)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero[data-position^="top"] .inner {
+    align-items: start;
+  }
+
+  .hero[data-position^="bottom"] .inner {
+    align-items: end;
+  }
+
+  .hero[data-place="background"] .content {
+    max-width: 620px;
+    width: 100%;
+  }
+
+  .hero[data-place="background"][data-position$="center"] .content {
+    justify-self: center;
+  }
+
+  .hero[data-place="background"][data-position$="right"] .content {
+    justify-self: end;
+  }
+
+  @media (min-width: 768px) {
+    .hero[data-place="side"][data-position$="right"] .image {
+      order: -1;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .hero[data-place="side"] {
+      min-height: 0;
+    }
+
+    .hero[data-place="background"] {
+      --hero-height: 420px;
+    }
+
+    .inner {
+      gap: 28px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .image {
+      max-width: 260px;
+      order: -1;
+    }
+  }
+}

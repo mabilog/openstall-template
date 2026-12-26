@@ -1,0 +1,58 @@
+.screen {
+  display: grid;
+  gap: 20px;
+}
+
+.resetAll {
+  justify-self: start;
+}
+
+.section {
+  display: grid;
+  gap: 12px;
+  border-top: 1px solid var(--editor-border, #cfcfcf);
+  padding-top: 16px;
+}
+
+.sectionHead {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.sectionHead h3 {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.scheme {
+  border: 1px solid var(--editor-border, #cfcfcf);
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.field input,
+.field select {
+  min-width: 0;
+  width: 100%;
+}
+
+.hint {
+  color: var(--editor-muted, #4a4a4a);
+  font-size: 0.85rem;
+  grid-column: 1 / -1;
+}
+
+.check {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+}

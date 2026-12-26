@@ -1,0 +1,64 @@
+{
+  "name": "openstall",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "npm run content:check",
+    "build": "next build",
+    "postbuild": "node scripts/run.mjs scripts/check-build.ts",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:unit": "vitest run",
+    "test": "playwright test",
+    "test:browsers": "ALL_BROWSERS=1 playwright test",
+    "content:check": "node scripts/run.mjs scripts/content-check.ts",
+    "store:empty": "node scripts/run.mjs scripts/store-empty.ts",
+    "release:prepare": "node scripts/run.mjs scripts/release-prepare.ts",
+    "release:check": "node scripts/run.mjs scripts/release-check.ts",
+    "release:finish": "node scripts/run.mjs scripts/release-finish.ts",
+    "task": "node scripts/run.mjs scripts/task.ts",
+    "check": "node scripts/run.mjs scripts/check.ts",
+    "content:get": "node scripts/run.mjs scripts/content-get.ts"
+  },
+  "dependencies": {
+    "@puckeditor/core": "0.24.3",
+    "@vercel/blob": "2.9.0",
+    "better-auth": "1.7.31",
+    "css-tree": "3.2.1",
+    "fflate": "0.8.4",
+    "idb": "8.0.4",
+    "minisearch": "7.2.0",
+    "next": "16.5.3",
+    "next-intl": "4.17.4",
+    "octokit": "5.0.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sanitize-html": "2.19.0",
+    "server-only": "0.0.1",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "@vercel/cli-config": {
+      "zod": "4.6.7"
+    }
+  }
+}

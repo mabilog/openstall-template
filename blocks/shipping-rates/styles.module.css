@@ -1,0 +1,9 @@
+@layer modules {
+  .rates {
+    line-height: 1.6;
+  }
+
+  .rates [data-part="rate"] {
+    font-weight: 600;
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 3,
+  "id": "not-found",
+  "modules": [
+    {
+      "type": "NotFoundMessage",
+      "props": {
+        "id": "NotFoundMessage-start",
+        "title": {
+          "en": "We cannot find this page",
+          "fr": "Cette page est introuvable"
+        },
+        "label": {
+          "en": "Back to the home page",
+          "fr": "Retour à l’accueil"
+        },
+        "link": {
+          "kind": "page",
+          "pageId": "home"
+        },
+        "style": {
+          "align": "center",
+          "scheme": "plain"
+        },
+        "text": {
+          "en": "<p>It may have moved, or the address may have a typing mistake.</p>",
+          "fr": "<p>Elle a peut-être changé d’adresse, ou l’adresse contient une faute de frappe.</p>"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

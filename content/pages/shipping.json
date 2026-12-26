@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "shipping",
+  "slug": "shipping",
+  "title": {
+    "en": "Shipping",
+    "fr": "Livraison"
+  },
+  "modules": [
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-shipping",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-shipping",
+              "level": "h1",
+              "text": {
+                "en": "Shipping",
+                "fr": "Livraison"
+              },
+              "textSize": {
+                "desktop": 40,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-shipping",
+              "text": {
+                "en": "<p><strong>Replace before launch.</strong> This is an example, not legal advice.</p><p>We ship to Canada and the United States. Say here how long an order takes, and how you send it.</p>",
+                "fr": "<p><strong>À remplacer avant le lancement.</strong> Ceci est un exemple, pas un conseil juridique.</p><p>Nous livrons au Canada et aux États-Unis. Dites ici combien de temps prend une commande, et comment vous l’envoyez.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "ShippingRates",
+            "props": {
+              "id": "ShippingRates-shipping",
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {},
+    "image": null
+  }
+}

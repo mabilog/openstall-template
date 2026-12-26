@@ -1,0 +1,22 @@
+@layer modules {
+  .heading {
+    font-family: var(--font-heading);
+    font-weight: var(--font-heading-weight);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  .heading[data-align="left"] {
+    text-align: left;
+  }
+
+  .heading[data-align="center"] {
+    text-align: center;
+  }
+
+  .heading[data-align="right"] {
+    text-align: right;
+  }
+}

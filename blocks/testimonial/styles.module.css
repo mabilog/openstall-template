@@ -1,0 +1,44 @@
+@layer modules {
+  .card {
+    background: var(--color-background);
+    border: max(1px, var(--border-width)) solid var(--color-border);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    height: 100%;
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: var(--space-5);
+  }
+
+  .card blockquote {
+    margin: 0;
+  }
+
+  .card figcaption {
+    align-items: center;
+    display: flex;
+    gap: var(--space-3);
+    justify-content: var(--block-align, flex-start);
+    margin-top: auto;
+  }
+
+  .photo {
+    border-radius: 50%;
+    flex: none;
+    height: 48px;
+    object-fit: cover;
+    width: 48px;
+  }
+
+  .person {
+    display: grid;
+    line-height: 1.4;
+  }
+
+  .person > span {
+    color: var(--color-muted);
+  }
+}

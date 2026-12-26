@@ -1,0 +1,8 @@
+@layer modules {
+  .icon {
+    align-self: var(--block-align, flex-start);
+    color: var(--color-accent);
+    line-height: 0;
+    width: fit-content;
+  }
+}

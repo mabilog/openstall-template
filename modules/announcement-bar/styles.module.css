@@ -1,0 +1,69 @@
+@layer modules {
+  .bar {
+    padding: var(--space-2) var(--gutter);
+    position: relative;
+  }
+
+  .blocks {
+    align-items: center;
+    display: grid;
+    gap: var(--space-2) var(--space-4);
+    justify-items: center;
+    margin-inline: auto;
+    max-width: var(--page-width);
+    min-height: 32px;
+    text-align: center;
+  }
+
+  .bar [data-block="text"] {
+    color: inherit;
+  }
+
+  .bar [data-block="button"] {
+    align-self: center;
+    padding: var(--space-1) var(--space-4);
+  }
+
+  .pause {
+    align-items: center;
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    display: none;
+    height: 32px;
+    inset-inline-end: var(--space-2);
+    justify-content: center;
+    padding: 0;
+    position: absolute;
+    top: calc(50% - 16px);
+    width: 32px;
+  }
+
+  .bar :is(a, button):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+    /* All in one place, as high as the longest. */
+    .rotation [data-block="text"] {
+      grid-area: 1 / 1;
+    }
+
+    .rotation {
+      padding-inline: var(--space-5);
+    }
+
+    .pause {
+      display: flex;
+    }
+
+    @media (min-width: 768px) {
+      .rotation .blocks {
+        grid-auto-flow: column;
+        justify-content: center;
+      }
+    }
+  }
+}

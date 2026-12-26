@@ -1,0 +1,10 @@
+@layer modules {
+  .image {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .open button {
+    width: 100%;
+  }
+}

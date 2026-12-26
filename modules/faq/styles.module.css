@@ -1,0 +1,6 @@
+@layer modules {
+  .questions {
+    border-top: 1px solid var(--color-border);
+    min-width: 0;
+  }
+}

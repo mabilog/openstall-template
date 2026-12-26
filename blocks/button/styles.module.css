@@ -1,0 +1,28 @@
+@layer modules {
+  .button {
+    align-self: var(--block-align, flex-start);
+    border: var(--border-width) solid var(--color-accent);
+    border-radius: var(--radius-button);
+    display: inline-block;
+    line-height: 1.2;
+    padding: 0.95em 1.9em;
+    text-align: center;
+    text-decoration: none;
+    width: fit-content;
+  }
+
+  .button[data-look="filled"] {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  .button[data-look="outline"] {
+    background: transparent;
+    color: var(--color-accent);
+  }
+
+  .button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}

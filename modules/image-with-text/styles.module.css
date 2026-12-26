@@ -1,0 +1,53 @@
+@layer modules {
+  .inner {
+    align-items: center;
+    display: grid;
+    gap: var(--space-7);
+    grid-template-columns: minmax(0, var(--photo, 1fr)) minmax(0, var(--text, 1fr));
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .inner[data-width="third"] {
+    --text: 2fr;
+  }
+
+  .inner[data-width="two-thirds"] {
+    --photo: 2fr;
+  }
+
+  .content {
+    min-width: 0;
+  }
+
+  @media (min-width: 768px) {
+    .inner[data-side="right"] {
+      grid-template-columns: minmax(0, var(--text, 1fr)) minmax(0, var(--photo, 1fr));
+    }
+
+    .inner[data-side="right"] .content {
+      order: -1;
+    }
+  }
+
+  /* No photo yet: the text takes the whole width. */
+  .inner:not(:has([data-part="image"])) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  @media (max-width: 1023.98px) {
+    .inner {
+      gap: var(--space-6);
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .inner {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .inner[data-mobile-first="text"] .content {
+      order: -1;
+    }
+  }
+}

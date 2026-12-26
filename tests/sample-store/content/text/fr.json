@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "text": {
+    "footer.menu": "Pied de page",
+    "header.menu": "Principal",
+    "language.en": "English",
+    "language.fr": "Français",
+    "language.switch": "Langue"
+  }
+}

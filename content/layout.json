@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 2,
+  "after": [
+    {
+      "type": "Footer",
+      "props": {
+        "id": "Footer-store",
+        "blocks": [
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-footer",
+              "text": {
+                "en": "<p>Three small-batch cookies, by the box.</p>",
+                "fr": "<p>Trois biscuits en petites fournées, à la boîte.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Menu",
+            "props": {
+              "id": "Menu-footer",
+              "look": "list",
+              "menu": "footer",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "SocialLinks",
+            "props": {
+              "id": "SocialLinks-footer",
+              "facebook": {
+                "kind": "url",
+                "newTab": true,
+                "url": "https://www.facebook.com/"
+              },
+              "instagram": {
+                "kind": "url",
+                "newTab": true,
+                "url": "https://www.instagram.com/"
+              },
+              "pinterest": null,
+              "tiktok": null,
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              },
+              "x": null,
+              "youtube": null
+            }
+          }
+        ],
+        "columns": 3,
+        "email": "shown",
+        "smallPrint": {
+          "en": "Cookie Shop. A sample store.",
+          "fr": "Cookie Shop. Une boutique d’exemple."
+        },
+        "style": {
+          "scheme": "dark"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "before": [
+    {
+      "type": "AnnouncementBar",
+      "props": {
+        "id": "AnnouncementBar-store",
+        "blocks": [
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-announcement-one",
+              "text": {
+                "en": "<p>Baked to order, shipped across Canada and the United States</p>",
+                "fr": "<p>Cuits sur commande, livrés partout au Canada et aux États-Unis</p>"
+              },
+              "textSize": {
+                "desktop": 14,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-announcement-two",
+              "text": {
+                "en": "<p>Every cookie comes in a box of 6 or 12</p>",
+                "fr": "<p>Chaque biscuit se vend en boîte de 6 ou de 12</p>"
+              },
+              "textSize": {
+                "desktop": 14,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "seconds": 7,
+        "style": {
+          "scheme": "dark"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    },
+    {
+      "type": "Header",
+      "props": {
+        "id": "Header-store",
+        "blocks": [
+          {
+            "type": "Search",
+            "props": {
+              "id": "Search-header",
+              "look": "icon",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CartLink",
+            "props": {
+              "id": "CartLink-header",
+              "look": "icon",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "fixed": "up",
+        "line": "shown",
+        "logo": [
+          {
+            "type": "Logo",
+            "props": {
+              "id": "Logo-header",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "logoPlace": "left",
+        "panel": [
+          {
+            "type": "Menu",
+            "props": {
+              "id": "Menu-header",
+              "look": "row",
+              "menu": "main",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "LanguageSwitcher",
+            "props": {
+              "id": "LanguageSwitcher-header",
+              "look": "codes",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "CountrySwitcher",
+            "props": {
+              "id": "CountrySwitcher-header",
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "scheme": "plain"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ]
+}

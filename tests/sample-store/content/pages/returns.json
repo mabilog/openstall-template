@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "returns",
+  "slug": "returns",
+  "title": {
+    "en": "Returns",
+    "fr": "Retours"
+  },
+  "modules": [
+    {
+      "type": "RichText",
+      "props": {
+        "id": "RichText-returns",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-returns",
+              "level": "h1",
+              "text": {
+                "en": "Returns",
+                "fr": "Retours"
+              },
+              "textSize": {
+                "desktop": 40,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          },
+          {
+            "type": "Text",
+            "props": {
+              "id": "Text-returns",
+              "text": {
+                "en": "<p><strong>Replace before launch.</strong> This is an example, not legal advice.</p><p>Say what you do when something arrives broken or wrong: how many days people have to tell you, and whether you replace it or give the money back.</p><h3>What cannot be returned</h3><p>Say which products cannot come back, such as fresh food.</p>",
+                "fr": "<p><strong>À remplacer avant le lancement.</strong> Ceci est un exemple, pas un conseil juridique.</p><p>Dites ce que vous faites quand un produit arrive brisé ou n’est pas le bon : le délai pour vous écrire, et si vous le remplacez ou le remboursez.</p><h3>Ce qui ne peut pas être retourné</h3><p>Dites quels produits ne peuvent pas être repris, comme les aliments frais.</p>"
+              },
+              "textSize": {
+                "desktop": 16,
+                "mobile": "auto",
+                "tablet": "auto"
+              },
+              "visibility": {
+                "desktop": true,
+                "mobile": true,
+                "tablet": true
+              }
+            }
+          }
+        ],
+        "style": {
+          "align": "left",
+          "scheme": "plain",
+          "width": "narrow"
+        },
+        "visibility": {
+          "desktop": true,
+          "mobile": true,
+          "tablet": true
+        }
+      }
+    }
+  ],
+  "seo": {
+    "title": {},
+    "description": {},
+    "image": null
+  }
+}

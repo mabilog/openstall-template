@@ -1,0 +1,8 @@
+@layer modules {
+  .title {
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+}

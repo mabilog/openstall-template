@@ -1,0 +1,32 @@
+@layer modules {
+  .message {
+    align-content: center;
+    display: grid;
+    min-height: 420px;
+  }
+
+  .message h1 {
+    font-size: calc(40px * var(--text-scale, 1));
+    line-height: 1.15;
+    overflow-wrap: break-word;
+  }
+
+  .text {
+    color: var(--color-muted);
+    overflow-wrap: break-word;
+  }
+
+  .text > * {
+    margin: 0;
+  }
+
+  .text a {
+    color: inherit;
+  }
+
+  @media (max-width: 767.98px) {
+    .message h1 {
+      font-size: calc(28px * var(--text-scale, 1));
+    }
+  }
+}

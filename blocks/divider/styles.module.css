@@ -1,0 +1,25 @@
+@layer modules {
+  .divider {
+    background: var(--color-border);
+    border: 0;
+    height: 1px;
+    margin: 0;
+    position: relative;
+    width: 100%;
+  }
+
+  /* Room to click it in the editor. */
+  .divider::after {
+    content: "";
+    inset: -8px 0;
+    position: absolute;
+  }
+
+  .divider[data-thickness="2"] {
+    height: 2px;
+  }
+
+  .divider[data-thickness="4"] {
+    height: 4px;
+  }
+}

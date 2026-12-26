@@ -1,0 +1,223 @@
+/* Custom CSS written by owners will sit outside these layers, so it always wins. */
+@layer reset, theme, modules, settings;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer theme {
+  :root {
+    --gutter: 50px;
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 72px;
+    /* Space above and below an item, against the size picked for desktop. */
+    --vertical-scale: 1;
+  }
+
+  @media (max-width: 767.98px) {
+    :root {
+      --gutter: 20px;
+      --vertical-scale: 0.6;
+    }
+  }
+
+  body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: calc(16px * var(--text-scale, 1));
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-heading-weight, 500);
+  }
+
+  /* Only for screen readers. */
+  .visually-hidden {
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+  }
+
+  .skip-link {
+    background: var(--color-background);
+    border: 2px solid currentColor;
+    border-radius: var(--radius-button);
+    color: var(--color-text);
+    left: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    position: fixed;
+    top: var(--space-2);
+    z-index: 3;
+  }
+
+  .skip-link:not(:focus) {
+    clip-path: inset(50%);
+  }
+
+  .store-before {
+    display: contents;
+  }
+
+  [data-scheme] {
+    background: var(--color-background);
+    color: var(--color-text);
+  }
+}
+
+/* What an owner picks for one item. The variables are set on the item by builder/store/item.ts. */
+@layer settings {
+  [data-style~="background"] {
+    --color-background: var(--item-background);
+    background: var(--item-background);
+  }
+
+  [data-style~="padding-top"] {
+    padding-top: calc(var(--item-padding-top) * var(--vertical-scale));
+  }
+
+  [data-style~="padding-bottom"] {
+    padding-bottom: calc(var(--item-padding-bottom) * var(--vertical-scale));
+  }
+
+  [data-style~="margin-top"] {
+    margin-top: calc(var(--item-margin-top) * var(--vertical-scale));
+  }
+
+  [data-style~="radius"] {
+    border-radius: var(--item-radius);
+  }
+
+  [data-style~="border"] {
+    border: max(1px, var(--border-width)) solid var(--color-border);
+  }
+
+  [data-style~="no-border"] {
+    border: 0;
+  }
+
+  /* A module's band stays as wide as the page; what is inside it gets the width. */
+  [data-module]:is([data-style~="width-narrow"], [data-style~="width-normal"], [data-style~="width-full"]) {
+    padding-inline: max(var(--gutter), calc((100% - var(--page-width)) / 2));
+  }
+
+  [data-module][data-style~="width-narrow"] {
+    --page-width: 720px;
+  }
+
+  [data-module][data-style~="width-full"] {
+    --page-width: 100%;
+  }
+
+  [data-block]:is([data-style~="width-narrow"], [data-style~="width-normal"]) {
+    align-self: var(--block-align, auto);
+    max-width: 720px;
+  }
+
+  [data-block][data-style~="width-narrow"] {
+    max-width: 480px;
+  }
+
+  [data-block][data-style~="width-full"] {
+    max-width: none;
+    width: 100%;
+  }
+
+  /* For items that do not draw an alignment themselves. */
+  [data-block][data-style~="place-left"] {
+    --block-align: flex-start;
+  }
+
+  [data-style~="align-left"] {
+    --block-align: flex-start;
+    text-align: left;
+  }
+
+  [data-block][data-style~="place-center"] {
+    --block-align: center;
+  }
+
+  [data-style~="align-center"] {
+    --block-align: center;
+    text-align: center;
+  }
+
+  [data-block][data-style~="place-right"] {
+    --block-align: flex-end;
+  }
+
+  [data-style~="align-right"] {
+    --block-align: flex-end;
+    text-align: right;
+  }
+
+  [data-block]:is([data-style~="align-left"], [data-style~="align-center"], [data-style~="align-right"]) {
+    align-self: var(--block-align);
+  }
+}
+
+@layer settings {
+  [data-text-size] {
+    font-size: calc(var(--size-desktop) * var(--text-scale, 1));
+  }
+
+  @media (min-width: 768px) and (max-width: 1023.98px) {
+    [data-text-size] {
+      font-size: calc(var(--size-tablet) * var(--text-scale, 1));
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    [data-text-size] {
+      font-size: calc(var(--size-mobile) * var(--text-scale, 1));
+    }
+  }
+}
+
+/* !important on purpose: a hidden item must stay hidden. */
+@media (min-width: 1024px) {
+  [data-hide-desktop] {
+    display: none !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  [data-hide-tablet] {
+    display: none !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  [data-hide-mobile] {
+    display: none !important;
+  }
+}

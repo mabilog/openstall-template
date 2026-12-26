@@ -1,0 +1,220 @@
+@layer modules {
+  .header {
+    padding: var(--space-4) var(--gutter);
+  }
+
+  .header:not([data-line="none"]) {
+    border-bottom: max(1px, var(--border-width)) solid var(--color-border);
+  }
+
+  .inner {
+    align-items: center;
+    display: flex;
+    gap: var(--space-3) var(--space-5);
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .logo {
+    flex: 0 1 auto;
+    max-width: 40%;
+    min-width: 0;
+  }
+
+  .blocks {
+    align-items: center;
+    display: flex;
+    flex: none;
+    gap: var(--space-2) var(--space-3);
+    margin-inline-start: auto;
+  }
+
+  /* The browser's own look of a popover is undone here, and wanted again only when it opens as a drawer. */
+  .drawer {
+    background: none;
+    border: 0;
+    color: inherit;
+    display: block;
+    flex: 1;
+    height: auto;
+    inset: auto;
+    margin: 0;
+    min-width: 0;
+    overflow: visible;
+    padding: 0;
+    position: static;
+    width: auto;
+  }
+
+  .panel {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    justify-content: flex-end;
+  }
+
+  .panel > [data-block="menu"] {
+    margin-inline-end: auto;
+  }
+
+  .open,
+  .close {
+    align-items: center;
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    display: none;
+    height: 44px;
+    justify-content: center;
+    padding: 0;
+    width: 44px;
+  }
+
+  .open:focus-visible,
+  .close:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+  }
+
+  @media (min-width: 1024px) {
+    /* The logo in the middle, with the menu on a line of its own. */
+    .inner[data-logo="center"] {
+      display: grid;
+      grid-template: ". logo blocks" auto "menu menu menu" auto / 1fr auto 1fr;
+    }
+
+    .inner[data-logo="center"] .logo {
+      grid-area: logo;
+      max-width: 480px;
+      text-align: center;
+    }
+
+    .inner[data-logo="center"] .drawer {
+      grid-area: menu;
+    }
+
+    .inner[data-logo="center"] .blocks {
+      grid-area: blocks;
+    }
+
+    .inner[data-logo="center"] .panel {
+      justify-content: center;
+    }
+
+    .inner[data-logo="center"] .panel > [data-block="menu"] {
+      margin-inline-end: 0;
+    }
+
+    .inner[data-logo="center"] .panel > [data-block="menu"] > ul {
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 1023.98px) {
+    .header {
+      padding-block: var(--space-2);
+    }
+
+    .inner {
+      gap: var(--space-2);
+    }
+
+    .open {
+      display: flex;
+      flex: none;
+      margin-inline-start: -10px;
+      order: -1;
+    }
+
+    /* With nothing in the drawer there is nothing to open. */
+    .open:not(:has(+ .drawer [data-block])) {
+      display: none;
+    }
+
+    .logo {
+      flex: 1;
+      max-width: none;
+    }
+
+    .inner[data-logo="center"] {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+    }
+
+    .inner[data-logo="center"] .logo {
+      grid-column: 2;
+      grid-row: 1;
+      text-align: center;
+    }
+
+    .inner[data-logo="center"] .blocks {
+      grid-column: 3;
+    }
+
+    .drawer:not(:popover-open) {
+      display: none;
+    }
+
+    .drawer:popover-open {
+      background: var(--color-background);
+      border-inline-end: 1px solid var(--color-border);
+      color: var(--color-text);
+      height: 100dvh;
+      inset: 0 auto 0 0;
+      max-height: none;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: var(--space-3) var(--space-4) var(--space-6);
+      position: fixed;
+      width: min(360px, 100vw - 44px);
+    }
+
+    .drawer::backdrop {
+      background: color-mix(in srgb, var(--color-text) 50%, transparent);
+    }
+
+    :root:has(.drawer:popover-open) {
+      overflow: hidden;
+    }
+
+    .close {
+      display: flex;
+      margin-inline-start: auto;
+    }
+
+    .panel {
+      align-items: stretch;
+      flex-flow: column;
+      gap: var(--space-5);
+    }
+
+    .panel > [data-block="menu"] {
+      margin-inline-end: 0;
+    }
+  }
+
+  /* On a very low screen, such as with a strong zoom, it would take most of the room. */
+  @media (min-height: 480px) {
+    .header:is([data-fixed="always"], [data-fixed="up"]) {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    :root:has(.header:is([data-fixed="always"], [data-fixed="up"])) {
+      scroll-padding-top: calc(var(--header-height, 96px) + var(--space-3));
+    }
+
+    .header[data-fixed="up"][data-away]:not(:focus-within) {
+      translate: 0 -100%;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .header[data-fixed="up"] {
+        transition: translate 0.2s;
+      }
+    }
+  }
+}

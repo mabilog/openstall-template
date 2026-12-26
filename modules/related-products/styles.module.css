@@ -1,0 +1,33 @@
+@layer modules {
+  .related {
+    padding: var(--module-padding) var(--gutter);
+  }
+
+  .inner {
+    display: grid;
+    gap: var(--space-5);
+    margin-inline: auto;
+    max-width: var(--page-width);
+  }
+
+  .inner h2 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .cards {
+    display: grid;
+    gap: var(--space-6) var(--space-5);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  @media (max-width: 767.98px) {
+    .cards {
+      gap: var(--space-5) var(--space-4);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
